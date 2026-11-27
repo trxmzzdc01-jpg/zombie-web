@@ -140,7 +140,7 @@ const server = http.createServer(async (req, res) => {
     p === "/api/reviews/" ||
     p === "/reviews/api/reviews"
   ) {
-    const reviews = fs.readFileSync(path.join(ROOT, "api", "reviews.json"));
+    const reviews = fs.readFileSync(path.join(ROOT, "data", "reviews.json"));
     return send(res, 200, reviews, {
       "Content-Type": "application/json; charset=utf-8",
       "Access-Control-Allow-Origin": "*",

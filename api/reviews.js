@@ -11,7 +11,7 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const file = path.join(__dirname, "reviews.json");
+    const file = path.join(__dirname, "..", "data", "reviews.json");
     const body = fs.readFileSync(file);
     res.statusCode = 200;
     return res.end(body);
