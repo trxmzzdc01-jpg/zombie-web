@@ -4,7 +4,7 @@ const path = require("path");
 const { URL } = require("url");
 const https = require("https");
 
-const ROOT = __dirname;
+const ROOT = require("path").join(__dirname, "..");
 const PORT = 8080;
 
 function loadEnv() {

@@ -4,8 +4,12 @@
 _git_push.sh
 _vercel_env.sh
 _vercel_setup.sh
+_push_fav.sh
+_redeploy.sh
 node_modules
 .DS_Store
+scripts
+server.js
 
 # Over Vercel 100MB file limit
 media/warzone-showcase.mp4
