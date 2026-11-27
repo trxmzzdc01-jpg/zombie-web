@@ -1,0 +1,1696 @@
+﻿{
+    "success":  true,
+    "pages":  1,
+    "total":  8,
+    "data":  [
+                 {
+                     "name":  "Fortnite",
+                     "visibility":  0,
+                     "imageName":  "c601db87-62ce-48cb-97fa-c10afc39ba7b.png",
+                     "order":  0,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Fortnite Ultimate",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "3b8ad360-51e8-4d0f-850f-bb4a401efd72.webp",
+                                                             "846ad8b7-79d1-4b3c-85cf-382ce59abc98.png"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "1 Day",
+                                                               "productId":  "857f103f-6ee9-4f66-b93c-705aeac65c00",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  8.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "instructions",
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  1,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "3ff24786-6e13-4dbe-aba4-ceac1bb0b860",
+                                                               "dateCreated":  "2026-07-30T10:07:26.355145+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Week",
+                                                               "productId":  "857f103f-6ee9-4f66-b93c-705aeac65c00",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  29.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "instructions",
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  1,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "4b3755eb-3f2f-48fc-a71f-d971332b37b2",
+                                                               "dateCreated":  "2026-07-30T10:09:00.21893+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime + Lifetime Perm Spoofer",
+                                                               "productId":  "857f103f-6ee9-4f66-b93c-705aeac65c00",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  199.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "instructions",
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  1,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "9ded4d8f-df35-4800-aea7-4dbd4f409d4f",
+                                                               "dateCreated":  "2026-07-30T10:09:31.484489+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Month",
+                                                               "productId":  "857f103f-6ee9-4f66-b93c-705aeac65c00",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  45.00,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "instructions",
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  1,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "afc8b4e6-9b6e-4218-9127-c7b25aa0db2c",
+                                                               "dateCreated":  "2026-07-30T10:09:31.313239+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "857f103f-6ee9-4f66-b93c-705aeac65c00",
+                                          "dateCreated":  "2026-07-30T10:07:26.355124+00:00"
+                                      },
+                                      {
+                                          "name":  "Fortnite Private",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "0817a80c-39d3-4e8c-9811-d2e19adce595.webp",
+                                                             "9f8784c1-eb72-4a06-821e-4e00bb82d350.webp",
+                                                             "8af588cc-8361-490d-b9ae-f0d9c8925be3.png",
+                                                             "60088d0c-db58-41ac-9161-d64aae938f6d.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  1,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "private",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  10.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  4,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "3834d55f-0356-4d9d-bf4f-2c9ca3d1c7c0",
+                                                               "dateCreated":  "2026-03-16T16:07:21.019553+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 day",
+                                                               "productId":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  21.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  32,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "6666be42-39da-459c-b7b5-a69083a0af5a",
+                                                               "dateCreated":  "2026-03-16T16:08:34.629887+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime + Lifetime Perm Woofer",
+                                                               "productId":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  288.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  46,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "acef5c13-1d97-493c-8590-2bb3fc908528",
+                                                               "dateCreated":  "2026-03-16T16:08:34.862226+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "7 day",
+                                                               "productId":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  37.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  42,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "b1f1ce4d-e998-41f2-953e-acc6914e6d03",
+                                                               "dateCreated":  "2026-03-16T16:08:34.703749+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "30 day",
+                                                               "productId":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  69.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  44,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "e3f56b34-4d2f-441e-a853-cac3f5dfe5e3",
+                                                               "dateCreated":  "2026-03-16T16:08:34.786828+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  true,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "edee43d9-991a-4d66-b0a6-b90cdd2eee26",
+                                          "dateCreated":  "2026-03-16T16:07:21.019523+00:00"
+                                      }
+                                  ],
+                     "id":  "f485ab28-6249-47e4-83ce-7ca64a4ed22e",
+                     "dateCreated":  "2026-03-16T16:17:02.858154+00:00"
+                 },
+                 {
+                     "name":  "HWID SPOOFERS",
+                     "visibility":  2,
+                     "imageName":  "124e2baa-4ce3-4f14-9226-7da796d6c98d.png",
+                     "order":  1,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Permanent Spoofer",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "42c94233-2551-4b1b-8310-302c466a6199.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "permunban",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "OneTime",
+                                                               "productId":  "e9fdca20-9525-4251-b699-aebe15682bd6",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  24.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  47,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "08965fd7-7bb5-4162-9822-094fde94ce85",
+                                                               "dateCreated":  "2026-03-16T16:23:02.681806+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "LifeTime",
+                                                               "productId":  "e9fdca20-9525-4251-b699-aebe15682bd6",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  49.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  8,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "cb6a1623-1bcc-4aa0-b976-aca2fdd811d9",
+                                                               "dateCreated":  "2026-03-16T16:23:34.978308+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  true,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "e9fdca20-9525-4251-b699-aebe15682bd6",
+                                          "dateCreated":  "2026-03-16T16:23:02.681771+00:00"
+                                      },
+                                      {
+                                          "name":  "Temporary Spoofer",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "6ab6e25f-2dc2-46b2-a81b-e3559a3de235.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  1,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "temporary-spoofer",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "006e4a4f-032c-4598-9804-6e73d158efd2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  6.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  1,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "59668a7d-d739-4b29-a837-bdccbab157c0",
+                                                               "dateCreated":  "2026-05-24T17:10:39.511976+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Month",
+                                                               "productId":  "006e4a4f-032c-4598-9804-6e73d158efd2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  32.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  36,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "5a30c34f-66cb-4bbf-8f7b-e9e1beaf256a",
+                                                               "dateCreated":  "2026-05-24T17:21:07.867504+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime",
+                                                               "productId":  "006e4a4f-032c-4598-9804-6e73d158efd2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  119.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  39,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "ef60ec70-70ec-4135-99f1-c4063c6494bf",
+                                                               "dateCreated":  "2026-05-24T17:21:17.482665+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 week",
+                                                               "productId":  "006e4a4f-032c-4598-9804-6e73d158efd2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  22.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  36,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "fb1890b9-e087-46b6-8373-b87936c3b902",
+                                                               "dateCreated":  "2026-05-24T17:20:54.764242+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "006e4a4f-032c-4598-9804-6e73d158efd2",
+                                          "dateCreated":  "2026-05-24T17:10:39.511939+00:00"
+                                      }
+                                  ],
+                     "id":  "075936b1-228f-4ab6-b8d6-8f045625a0a2",
+                     "dateCreated":  "2026-03-16T16:23:53.00305+00:00"
+                 },
+                 {
+                     "name":  "Rust",
+                     "visibility":  0,
+                     "imageName":  "3e65f145-f7b6-4830-8f81-dce29e7986be.png",
+                     "order":  2,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Rust ",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "4b8b3b8c-8ccd-4083-b965-a168ada2533a.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "rust",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "30 day",
+                                                               "productId":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  60.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  43,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "0d4d00ce-3a3e-413d-a85c-552dfbcd4674",
+                                                               "dateCreated":  "2026-03-16T16:36:15.960576+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  8.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  0,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  12,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "80fde353-5025-4683-874e-b5df5daefaad",
+                                                               "dateCreated":  "2026-03-16T16:34:18.479779+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 Day",
+                                                               "productId":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  19.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  15,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "9863b021-39c2-46f1-93e2-5234f8f67f53",
+                                                               "dateCreated":  "2026-07-13T19:18:36.808013+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "7 day",
+                                                               "productId":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  32.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  19,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "9da52386-9201-46fc-9105-b8b11c7121f9",
+                                                               "dateCreated":  "2026-03-16T16:36:15.876228+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime",
+                                                               "productId":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  214.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  48,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "ec29f349-ed92-47c8-9eda-77bb6ac7ba95",
+                                                               "dateCreated":  "2026-03-16T16:36:16.047561+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "f47b77a1-7a16-43f8-a2aa-39f09bd7c5f7",
+                                          "dateCreated":  "2026-03-16T16:34:18.479747+00:00"
+                                      }
+                                  ],
+                     "id":  "290bba64-60e3-4ab7-8a76-9cb524ac72fb",
+                     "dateCreated":  "2026-03-16T16:28:41.50116+00:00"
+                 },
+                 {
+                     "name":  "Call Of Duty",
+                     "visibility":  0,
+                     "imageName":  "80b174bf-5ab5-48f7-9200-3183596d3607.png",
+                     "order":  3,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "COD Private",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "be6a7368-a1bd-44e2-b591-b62861d50c33.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "cod",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "22b39855-8332-4775-b355-43881c2014e2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  7.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  35,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "0abb3f4f-e6d6-42cc-aef2-dd2c12f686c9",
+                                                               "dateCreated":  "2026-03-16T16:25:52.45816+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "30 days",
+                                                               "productId":  "22b39855-8332-4775-b355-43881c2014e2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  39.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  49,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "28544ffb-e58e-420b-8afa-8bea601d5d5f",
+                                                               "dateCreated":  "2026-03-16T16:27:14.213589+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime",
+                                                               "productId":  "22b39855-8332-4775-b355-43881c2014e2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  149.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  50,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "40198aa2-e543-48ea-b259-8aadb27a10f3",
+                                                               "dateCreated":  "2026-03-16T16:27:14.308542+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "7 day",
+                                                               "productId":  "22b39855-8332-4775-b355-43881c2014e2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  21.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  50,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "442eb531-3d4e-475b-8b84-7a6d5a75979a",
+                                                               "dateCreated":  "2026-03-16T16:27:14.129103+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 day",
+                                                               "productId":  "22b39855-8332-4775-b355-43881c2014e2",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  13.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  49,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "baefbf56-3da0-41ec-9cbf-26e53b72324e",
+                                                               "dateCreated":  "2026-03-16T16:27:14.037801+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "22b39855-8332-4775-b355-43881c2014e2",
+                                          "dateCreated":  "2026-03-16T16:25:52.458121+00:00"
+                                      }
+                                  ],
+                     "id":  "d75b5114-873a-46c0-8e02-410838952492",
+                     "dateCreated":  "2026-03-16T16:28:21.278752+00:00"
+                 },
+                 {
+                     "name":  "Arc Raiders",
+                     "visibility":  0,
+                     "imageName":  "05bca6c0-fe8e-453e-a578-ba9274e62823.png",
+                     "order":  4,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Arc Raiders Melatonin",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "868a1e4d-6c00-4a4e-aaae-ab3f6a831763.webp",
+                                                             "62c5ca8d-22b3-4238-9397-70287fc8be15.png",
+                                                             "f41e3984-67c6-4ada-812f-f2012a5f4998.png",
+                                                             "81548bd9-e590-4247-9d16-dc8611ba3537.png"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "arc-raiders-melatonin",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "Lifetime + Lifetime Spoofer",
+                                                               "productId":  "a809c076-3001-47c0-943d-8360e29ebf82",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  119.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  49,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "4006500f-0137-473b-a6f0-218df5d81ded",
+                                                               "dateCreated":  "2026-03-16T16:42:35.49031+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 Days",
+                                                               "productId":  "a809c076-3001-47c0-943d-8360e29ebf82",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  11.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  28,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "7ea504bd-4805-4c8b-b261-a508b04717e9",
+                                                               "dateCreated":  "2026-03-16T16:41:22.920549+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Week",
+                                                               "productId":  "a809c076-3001-47c0-943d-8360e29ebf82",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  19.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  5,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "beb54e90-ad6a-470a-9e9c-ef06f22becd3",
+                                                               "dateCreated":  "2026-03-16T16:42:35.33518+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Month",
+                                                               "productId":  "a809c076-3001-47c0-943d-8360e29ebf82",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  39.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  5,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "bf3528ca-744e-4a29-80f2-57b45d12a48e",
+                                                               "dateCreated":  "2026-03-16T16:42:35.408408+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  true,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "a809c076-3001-47c0-943d-8360e29ebf82",
+                                          "dateCreated":  "2026-03-16T16:41:22.920503+00:00"
+                                      }
+                                  ],
+                     "id":  "c0affcd4-9284-454d-ba65-3b590648acda",
+                     "dateCreated":  "2026-03-16T16:29:24.324466+00:00"
+                 },
+                 {
+                     "name":  "Rainbow Six Siege",
+                     "visibility":  0,
+                     "imageName":  "bb2a7d09-6a1e-4f1a-9f3c-62b6cac5931f.png",
+                     "order":  5,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "R6 Melatonin",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "01ebd3a5-8f79-407b-a6b2-ddafe883382b.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "r6",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "7 day",
+                                                               "productId":  "d74ccd21-37fa-4760-9478-622d24c29e42",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  29.90,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  17,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "2cb2ac01-7eb9-4fb5-a33f-7740de9b0f13",
+                                                               "dateCreated":  "2026-03-16T16:51:45.92758+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "d74ccd21-37fa-4760-9478-622d24c29e42",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  7.90,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  9,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "5decb13c-0dbe-41a5-aea2-3de1899b5759",
+                                                               "dateCreated":  "2026-03-16T16:47:36.09572+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "Lifetime + [Lifetime Perm Spoofer OR 30 Day Temp Spoofer]",
+                                                               "productId":  "d74ccd21-37fa-4760-9478-622d24c29e42",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  144.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  23,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "c8b97f5b-d902-487f-a63c-485433bd9c3d",
+                                                               "dateCreated":  "2026-05-24T23:07:19.159303+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "30 days",
+                                                               "productId":  "d74ccd21-37fa-4760-9478-622d24c29e42",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  54.90,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  22,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "fad2a584-709b-4d55-af1b-7842f96c4879",
+                                                               "dateCreated":  "2026-03-16T16:51:46.014525+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "d74ccd21-37fa-4760-9478-622d24c29e42",
+                                          "dateCreated":  "2026-03-16T16:47:36.095685+00:00"
+                                      }
+                                  ],
+                     "id":  "abac391e-681f-4fef-89a5-d10d4674b567",
+                     "dateCreated":  "2026-03-16T16:29:49.054404+00:00"
+                 },
+                 {
+                     "name":  "Rob Run",
+                     "visibility":  0,
+                     "slug":  "rob-run-cheats",
+                     "imageName":  "24638dcc-4700-4bd7-9557-7c7dffc3a8ba.png",
+                     "order":  7,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Rob Run External",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "d5eda1d3-f9eb-4e51-b088-69dfda6058aa.png",
+                                                             "c698aa9f-c246-4cb2-a6ea-c049e178cab4.webp",
+                                                             "dff59b44-6e17-41ef-8680-3e7056e02815.webp",
+                                                             "61b0770d-3584-4a16-96dc-a867af8deeb0.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "Lifetime",
+                                                               "productId":  "812e7473-e390-4474-8f60-908d787e1480",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  149.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  5,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  true,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "221835d5-4a9a-4e02-845d-6b4fad51b16d",
+                                                               "dateCreated":  "2026-11-27T15:52:20.99086+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Day",
+                                                               "productId":  "812e7473-e390-4474-8f60-908d787e1480",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  6.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  36,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "26576c1d-8259-4cc2-8ff2-d6c176086c2f",
+                                                               "dateCreated":  "2026-11-27T06:38:09.279144+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 Month",
+                                                               "productId":  "812e7473-e390-4474-8f60-908d787e1480",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  49.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  4,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  true,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "7591c1f5-4943-4735-b09b-a06fb5a2f39f",
+                                                               "dateCreated":  "2026-11-27T15:52:20.783133+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "7 Day",
+                                                               "productId":  "812e7473-e390-4474-8f60-908d787e1480",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  27.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  3,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  true,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "87777af2-3fe8-498e-b7cd-95e782936279",
+                                                               "dateCreated":  "2026-11-27T15:52:20.554784+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 Day",
+                                                               "productId":  "812e7473-e390-4474-8f60-908d787e1480",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  15.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  2,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  0,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  true,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "f06a9086-f3b0-43a9-9b66-99e6e043e65d",
+                                                               "dateCreated":  "2026-11-27T15:52:20.329093+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "812e7473-e390-4474-8f60-908d787e1480",
+                                          "dateCreated":  "2026-11-27T06:38:09.276718+00:00"
+                                      }
+                                  ],
+                     "id":  "e203001d-9580-4613-8151-021cc19f251a",
+                     "dateCreated":  "2026-11-27T06:36:51.175259+00:00"
+                 },
+                 {
+                     "name":  "Apex Legends",
+                     "visibility":  0,
+                     "imageName":  "7404e450-6727-4d1d-a576-b55727b56db4.png",
+                     "order":  7,
+                     "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                     "products":  [
+                                      {
+                                          "name":  "Apex Legends Melatonin",
+                                          "description":  "",
+                                          "imageNames":  [
+                                                             "6517735e-bcaf-43c9-9c7a-9c252bb3533e.webp"
+                                                         ],
+                                          "rating":  0,
+                                          "order":  0,
+                                          "visibility":  0,
+                                          "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                          "slug":  "apex",
+                                          "variants":  [
+                                                           {
+                                                               "name":  "Lifetime",
+                                                               "productId":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  199.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  49,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "1ebe867e-9766-40cf-b7ff-e2364e46ea82",
+                                                               "dateCreated":  "2026-03-16T18:57:41.484441+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "7 day",
+                                                               "productId":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  22.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  50,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "25c015e9-40e9-414a-9849-be86b9321215",
+                                                               "dateCreated":  "2026-03-16T18:57:41.329705+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "3 day",
+                                                               "productId":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  17.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  47,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "26532b32-96cd-431c-9be6-dc6164d7b15e",
+                                                               "dateCreated":  "2026-03-16T18:57:41.258278+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "30 day",
+                                                               "productId":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  60.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "license_keys",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  50,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "40948b2f-239e-405c-a17b-d0246945d7f8",
+                                                               "dateCreated":  "2026-03-16T18:57:41.40409+00:00"
+                                                           },
+                                                           {
+                                                               "name":  "1 day",
+                                                               "productId":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                                               "storeId":  "cd10dc46-451a-4874-af2a-d8eb3a67c19c",
+                                                               "cost":  8.99,
+                                                               "minimumQuantity":  1,
+                                                               "maximumQuantity":  -1,
+                                                               "order":  1,
+                                                               "requireDiscordAuthorization":  false,
+                                                               "type":  0,
+                                                               "deliveryTypes":  [
+                                                                                     "dynamic",
+                                                                                     "instructions"
+                                                                                 ],
+                                                               "imageNames":  [
+
+                                                                              ],
+                                                               "stock":  40,
+                                                               "hideStock":  false,
+                                                               "isOutOfStock":  false,
+                                                               "stockMode":  0,
+                                                               "customFields":  [
+
+                                                                                ],
+                                                               "volumeDiscounts":  [
+
+                                                                                   ],
+                                                               "disableVolumeDiscountOnCoupon":  false,
+                                                               "randomizeKeyDelivery":  false,
+                                                               "id":  "44747faf-4774-4539-bb70-1b6af48760f4",
+                                                               "dateCreated":  "2026-03-16T18:56:44.712173+00:00"
+                                                           }
+                                                       ],
+                                          "badges":  [
+
+                                                     ],
+                                          "isBestSeller":  false,
+                                          "hideStock":  false,
+                                          "affiliateDiscountMode":  0,
+                                          "id":  "70d98339-1693-4223-85e4-8572949cfe6a",
+                                          "dateCreated":  "2026-03-16T18:56:44.712141+00:00"
+                                      }
+                                  ],
+                     "id":  "8fce1637-fbe7-4855-92aa-efd65f4af5de",
+                     "dateCreated":  "2026-03-16T19:17:07.856153+00:00"
+                 }
+             ]
+}

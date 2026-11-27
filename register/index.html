@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Account | Zombie</title>
+  <meta name="description" content="Create your Zombie customer account to access orders, license keys and downloads.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://zombie.gg/register/">
+  <meta name="theme-color" content="#8B48B5">
+  <link rel="shortcut icon" href="/images/favcion_52x52.png" sizes="52x52" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/images/auth/zombie-login.png">
+  <link rel="stylesheet" href="/css/zombie-auth-page.css?v=3">
+</head>
+<body class="zombieAuthPage">
+  <div class="kaWrap">
+    <aside class="kaArt" aria-hidden="true">
+      <a class="kaArt_logo" href="/" tabindex="-1"><img src="/images/website-banner.png" alt=""></a>
+      <p class="kaArt_tag">Join Zombie.<span>Checkout once — keys, downloads and support live in your dashboard.</span></p>
+    </aside>
+
+    <div class="kaSide">
+      <header class="kaTop">
+        <a class="kaTop_logo" href="/"><img src="/images/zombie-logo.png" alt="Zombie"></a>
+        <a class="kaBack" href="/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          Back to store
+        </a>
+      </header>
+
+      <main class="kaCenter">
+        <div class="kaCard">
+          <h1 class="kaTitle">Create account</h1>
+          <p class="kaSwitch">Already have one? <a href="/login/">Sign in</a></p>
+
+          <div class="kaForm">
+            <p style="margin:0 0 16px;color:rgba(255,255,255,.72);line-height:1.5;font-size:14px;">
+              Accounts are created automatically when you checkout with Komerza. Open the customer dashboard to finish sign-up with a passwordless email link.
+            </p>
+            <a class="kaBtn" href="https://zombie.mykomerza.com/dashboard" rel="noopener" style="display:flex;align-items:center;justify-content:center;text-decoration:none;">
+              Open customer dashboard
+            </a>
+          </div>
+        </div>
+      </main>
+
+      <footer class="kaFoot">
+        © Zombie · <a href="/terms-of-service/">Terms</a> · <a href="/privacy-policy/">Privacy</a> · <a href="/support/">Support</a>
+      </footer>
+    </div>
+  </div>
+
+  <script src="/js/zombie-komerza-config.js?v=api-imgs-2"></script>
+  <script>
+    (function () {
+      var url = (window.ZOMBIE_KOMERZA && window.ZOMBIE_KOMERZA.dashboardUrl) || "https://zombie.mykomerza.com/dashboard";
+      document.querySelectorAll('a[href*="mykomerza.com/dashboard"]').forEach(function (a) {
+        a.href = url;
+      });
+    })();
+  </script>
+</body>
+</html>

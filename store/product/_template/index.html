@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | Zombie</title>
+  <meta name="theme-color" content="#8B48B5">
+  <link rel="shortcut icon" href="/images/favcion_52x52.png" sizes="52x52" type="image/png">
+  <link rel="stylesheet" href="/uploads/css_built_1/258adbb6e4f3e83cd3b355f84e3fa002_custom.css@v=1a5add167f1747185117.css" media="all">
+  <style>
+    body{margin:0;background:#111419;color:#e8eaf0;font-family:Inter,system-ui,sans-serif}
+    .zpWrap{max-width:1100px;margin:0 auto;padding:28px 18px 60px}
+    .zpTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+    .zpTop a{color:#fff;text-decoration:none}
+    .zpGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+    @media(max-width:860px){.zpGrid{grid-template-columns:1fr}}
+    .zpImage{width:100%;border-radius:12px;background:#1a1d24;display:block;aspect-ratio:1/1;object-fit:cover}
+    .zpTitle{font-size:clamp(28px,3vw,40px);margin:0 0 10px;font-weight:800}
+    .zpPrice{font-size:22px;color:#c4b5d8;margin:0 0 16px}
+    .zpDesc{color:#b7beca;line-height:1.6;margin:0 0 18px;white-space:pre-wrap}
+    .zpVariants{display:flex;flex-direction:column;gap:8px;margin:0 0 16px}
+    .elCluster_button{appearance:none;border:1px solid rgba(255,255,255,.1);background:#1a1d24;color:#fff;border-radius:10px;padding:12px 14px;text-align:left;cursor:pointer}
+    .elCluster_button.active,.elCluster_button.active:focus{border-color:#8B48B5 !important;background:#8B48B5 !important;color:#fff !important;outline:0;box-shadow:0 0 0 3px rgba(139,72,181,.35)}
+    .zpActions{display:flex;gap:10px;flex-wrap:wrap}
+    .zpBtn{appearance:none;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}
+    .zpBtnPrimary{background:#8B48B5;color:#fff}
+    .zpBtnGhost{background:rgba(255,255,255,.06);color:#fff}
+    .zpStatus{color:#ff8e8e;margin-top:10px}
+  </style>
+</head>
+<body data-zombie-product-page data-product-slug="">
+  <div class="zpWrap">
+    <div class="zpTop">
+      <a href="/">← Back to store</a>
+      <a href="/cart/">Cart <span data-zombie-cart-count hidden>0</span></a>
+    </div>
+    <div class="zpGrid">
+      <div>
+        <img class="zpImage" data-zombie-product-image src="/images/front-hwid.jpg" alt="">
+        <div data-zombie-product-videos></div>
+      </div>
+      <div>
+        <h1 class="zpTitle" data-zombie-product-title>Loading…</h1>
+        <p class="zpPrice" data-zombie-product-price></p>
+        <p class="zpDesc" data-zombie-product-description></p>
+        <div class="zpVariants" data-zombie-variant-list></div>
+        <div class="zpActions">
+          <button type="button" class="zpBtn zpBtnPrimary" data-zombie-buy-now>Buy Now</button>
+          <button type="button" class="zpBtn zpBtnGhost" data-zombie-add-cart>Add to cart</button>
+          <a class="zpBtn zpBtnGhost" href="https://zombie-setup.vercel.app/" target="_blank" rel="noopener" style="text-decoration:none;">Setup guide</a>
+        </div>
+        <p class="zpStatus" data-zombie-product-status></p>
+      </div>
+    </div>
+  </div>
+  <script src="/js/zombie-komerza-config.js?v=api-imgs-2"></script>
+  <script src="/js/zombie-store.js?v=api-imgs-2"></script>
+  <script>
+    (function () {
+      var parts = location.pathname.replace(/\/+$/, "").split("/");
+      var slug = decodeURIComponent(parts[parts.length - 1] || "");
+      document.body.setAttribute("data-product-slug", slug);
+      document.title = slug + " | Zombie";
+    })();
+  </script>
+</body>
+</html>

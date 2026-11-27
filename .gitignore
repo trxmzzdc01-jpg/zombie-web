@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.*.local
+node_modules/
+.DS_Store
+*.log
+.vercel
+.vscode/
+
+# GitHub / Vercel hard limits — keep oversized showcases out of the deploy
+media/warzone-showcase.mp4
+media/apex-legends-cheats.mp4
+media/ai-aimbot-showcase.mp4
+api/_kmz-user.json

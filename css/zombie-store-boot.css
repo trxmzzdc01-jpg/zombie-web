@@ -1,0 +1,36 @@
+/* Hide Komerza mount children until live data is painted — kills old-image flash */
+[data-zombie-categories]:not(.is-ready),
+[data-zombie-product-grid]:not(.is-ready),
+[data-zombie-status-tabs]:not(.is-ready),
+[data-zombie-status-main]:not(.is-ready) {
+  position: relative;
+  min-height: 140px;
+  pointer-events: none;
+}
+[data-zombie-categories]:not(.is-ready) > *,
+[data-zombie-product-grid]:not(.is-ready) > *,
+[data-zombie-status-tabs]:not(.is-ready) > *,
+[data-zombie-status-main]:not(.is-ready) > * {
+  display: none !important;
+}
+[data-zombie-categories]:not(.is-ready)::after,
+[data-zombie-product-grid]:not(.is-ready)::after,
+[data-zombie-status-main]:not(.is-ready)::after {
+  content: "Loading store…";
+  display: block;
+  color: rgba(255, 255, 255, 0.55);
+  font-weight: 600;
+  padding: 28px 8px;
+}
+[data-zombie-categories].is-ready,
+[data-zombie-product-grid].is-ready,
+[data-zombie-status-tabs].is-ready,
+[data-zombie-status-main].is-ready {
+  pointer-events: auto;
+  min-height: 0;
+}
+[data-zombie-categories].is-ready::after,
+[data-zombie-product-grid].is-ready::after,
+[data-zombie-status-main].is-ready::after {
+  content: none;
+}

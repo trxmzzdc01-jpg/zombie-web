@@ -1,0 +1,285 @@
+﻿:root {
+  --zc-bg: #0e1014;
+  --zc-panel: #171a21;
+  --zc-border: rgba(255, 255, 255, 0.07);
+  --zc-text: #e8eaf0;
+  --zc-muted: #8b93a7;
+  --zc-accent: #8B48B5;
+  --zc-accent-rgb: 139, 72, 181;
+  --zc-accent-dark: #5A2878;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--zc-bg);
+  color: var(--zc-text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Hide floating cart on checkout — you're already checking out */
+body[data-zombie-checkout-page] [data-zombie-cart-link] {
+  display: none !important;
+}
+
+.zcTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--zc-border);
+}
+.zcTop a {
+  color: var(--zc-muted);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+.zcTop a:hover { color: #fff; }
+.zcTop_logo img { height: 32px; width: auto; display: block; }
+
+.zcWrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 20px 64px;
+}
+
+.zcTitleRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.zcTitle {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.zcPayHint {
+  margin: 0;
+  color: var(--zc-muted);
+  font-size: 13px;
+}
+
+.zcGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 820px) {
+  .zcGrid { grid-template-columns: 1fr; }
+  .zcOrderCard { order: -1; }
+}
+
+.zcCard {
+  background: var(--zc-panel);
+  border: 1px solid var(--zc-border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.zcCard_head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--zc-border);
+  font-weight: 700;
+  font-size: 15px;
+}
+.zcCard_head i { color: var(--zc-accent); }
+.zcCard_body { padding: 18px; }
+
+.zcLabel {
+  display: block;
+  margin: 0 0 10px;
+  font-weight: 700;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.75);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.zcMethods {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.zcMethods li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--zc-border);
+  background: rgba(0, 0, 0, 0.22);
+  cursor: pointer;
+  transition: border-color .15s ease, background .15s ease;
+}
+.zcMethods li:hover { border-color: rgba(255, 255, 255, 0.16); }
+.zcMethods li.is-active {
+  border-color: rgba(var(--zc-accent-rgb), 0.65);
+  background: rgba(var(--zc-accent-rgb), 0.12);
+}
+.zcMethods input { accent-color: var(--zc-accent); width: 16px; height: 16px; margin: 0; }
+.zcMethods label { cursor: pointer; flex: 1; font-weight: 600; font-size: 14px; }
+
+.zcField { margin: 0 0 12px; }
+.zcField label {
+  display: block;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  font-weight: 600;
+}
+.zcField input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--zc-border);
+  background: rgba(0, 0, 0, 0.28);
+  color: #fff;
+  font-size: 14px;
+}
+.zcField input:focus {
+  outline: 0;
+  border-color: var(--zc-accent);
+  box-shadow: 0 0 0 3px rgba(var(--zc-accent-rgb), 0.25);
+}
+
+.zcPaypalInfo {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(var(--zc-accent-rgb), 0.1);
+  border: 1px solid rgba(var(--zc-accent-rgb), 0.22);
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+}
+.zcPaypalInfo a { color: #d2b4e8; }
+
+.zcSubmit {
+  appearance: none;
+  border: 0;
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: var(--zc-accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 15px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.zcSubmit:hover { filter: brightness(1.06); }
+.zcSubmit:disabled { opacity: 0.55; cursor: not-allowed; }
+.zcErr { color: #ff8e8e; min-height: 1.2em; margin: 8px 0 0; font-size: 13px; }
+.zcTerms {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: var(--zc-muted);
+  line-height: 1.45;
+}
+.zcTerms a { color: #c9a6e4; }
+
+.zcOrderTitle {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 800;
+}
+.zcOrderList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.zcOrderItem,
+.zcOrderRow {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--zc-border);
+}
+.zcOrderRow { grid-template-columns: 1fr auto; }
+.zcOrderItem:last-child { border-bottom: 1px solid var(--zc-border); }
+.zcOrderItem img {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #111;
+}
+.zcOrderMeta strong { display: block; font-size: 14px; }
+.zcOrderMeta span { color: var(--zc-muted); font-size: 12px; }
+.zcOrderPrice { font-weight: 700; white-space: nowrap; font-size: 14px; }
+.zcOrderRow strong { font-size: 13px; color: var(--zc-muted); font-weight: 600; }
+.zcOrderTotal {
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+}
+.zcEmpty {
+  padding: 8px 0 16px;
+  color: var(--zc-muted);
+  margin: 0;
+}
+.zcSummaryNote {
+  margin: 12px 0 0;
+  color: var(--zc-muted);
+  font-size: 12px;
+}
+
+#dcCheckoutOverlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(12, 14, 18, 0.6);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 20000;
+}
+html.dcCheckoutLoading #dcCheckoutOverlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+.zcWait {
+  text-align: center;
+  padding: 28px;
+  border-radius: 14px;
+  background: #191c23;
+  border: 1px solid var(--zc-border);
+  max-width: 340px;
+}
+.zcWait img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  animation: zcPulse 1.2s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px rgba(var(--zc-accent-rgb), 0.35));
+}
+.zcWait strong { display: block; margin-bottom: 6px; }
+.zcWait p { margin: 0; color: var(--zc-muted); font-size: 13px; line-height: 1.45; }
+@keyframes zcPulse {
+  0% { transform: scale(0.94); opacity: 0.7; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(0.94); opacity: 0.7; }
+}

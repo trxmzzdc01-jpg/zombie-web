@@ -1,0 +1,77 @@
+/* Hide guest auth controls before deferred auth JS runs */
+html.zombie-signed-in #elSignInLink,
+html.zombie-signed-in #elRegisterWrap,
+html.zombie-signed-in #elRegisterButton,
+html.zombie-signed-in #elSigninButton_mobile,
+html.zombie-signed-in #elRegisterButton_mobile,
+html.zombie-signed-in .zombieAuth_guest,
+body.zombie-signed-in #elSignInLink,
+body.zombie-signed-in #elRegisterWrap,
+body.zombie-signed-in #elRegisterButton,
+body.zombie-signed-in #elSigninButton_mobile,
+body.zombie-signed-in #elRegisterButton_mobile,
+body.zombie-signed-in .zombieAuth_guest {
+  display: none !important;
+}
+
+html.zombie-signed-in #gcAccountGate,
+body.zombie-signed-in #gcAccountGate {
+  display: none !important;
+}
+
+html.zombie-signed-in #gcAccountApp[hidden],
+body.zombie-signed-in #gcAccountApp[hidden] {
+  display: block !important;
+}
+
+#zombieAuthSignedIn.zombieAuth_signedIn--boot {
+  list-style: none;
+}
+
+#zombieAuthSignedIn .zombieAuth_userBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+#zombieAuthSignedIn .zombieAuth_userName {
+  font-weight: 600;
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#zombieAuthSignedIn .zombieAuth_avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Footer "Supported Games": games in the left column, newest games + HWID Spoofer / Utility Tools / Accounts in a second column on the right */
+html body .cFooter_nav > ul:first-child{display:grid;grid-template-columns:repeat(2,max-content);grid-auto-flow:row dense;column-gap:3.5em;align-content:start;}
+html body .cFooter_nav > ul:first-child > h3{grid-column:1 / -1;}
+html body .cFooter_nav > ul:first-child > li{grid-column:1;}
+html body .cFooter_nav > ul:first-child > li:has(> a[href*="category/rob-run-cheats/"]),
+html body .cFooter_nav > ul:first-child > li:has(> a[href*="category/wardogs-cheats/"]),
+html body .cFooter_nav > ul:first-child > li:has(> a[href*="category/hwid-spoofer/"]),
+html body .cFooter_nav > ul:first-child > li:has(> a[href*="category/utility-tool/"]),
+html body .cFooter_nav > ul:first-child > li:has(> a[href*="category/accounts/"]){grid-column:2;}
+@media (max-width:420px){html body .cFooter_nav > ul:first-child{column-gap:1.5em;}}
+@media (min-width:768px){html body .cFooter_nav{grid-template-columns:max-content minmax(180px,1fr);column-gap:4em;}}

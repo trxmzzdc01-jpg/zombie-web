@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/api/reviews", "destination": "/api/reviews" },
+    { "source": "/api/reviews/", "destination": "/api/reviews" },
+    { "source": "/reviews/api/reviews", "destination": "/api/reviews" },
+    { "source": "/api/komerza/categories", "destination": "/api/komerza-categories" },
+    { "source": "/api/komerza/categories/", "destination": "/api/komerza-categories" },
+    { "source": "/api/komerza/products", "destination": "/api/komerza-products" },
+    { "source": "/api/komerza/products/", "destination": "/api/komerza-products" },
+    {
+      "source": "/store/product/:slug/",
+      "destination": "/store/product/:slug/index.html"
+    },
+    {
+      "source": "/store/product/:slug",
+      "destination": "/store/product/:slug/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/guides",
+      "destination": "https://zombie-setup.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/guides/:path*",
+      "destination": "https://zombie-setup.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/forums",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/forums/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ]
+}
