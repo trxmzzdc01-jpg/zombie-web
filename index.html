@@ -4,6 +4,7 @@
 <html id="" lang="en-US" dir="ltr">
 	<head>
 <link rel="stylesheet" href="/css/zombie-auth-boot.css">
+<link rel="stylesheet" href="/css/zombie-mobile.css?v=m1">
 <link rel="stylesheet" href="/css/zombie-store-boot.css">
 <script src="/js/zombie-auth-boot.js"></script>
 		<meta charset="utf-8">
@@ -315,14 +316,14 @@
 .zombieReviews_nav:disabled{opacity:.4;cursor:default;transform:none;}
 .zombieReviews_status{padding:18px 20px;background:#1D2128;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.18);color:#c7d0e0;font-size:14px;line-height:1.6;margin:0 0 16px 0;}
 .zombieReviews_status[hidden]{display:none !important;}
-.zombieReviews_track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 12px;scroll-padding-inline:4px;box-sizing:border-box;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
+.zombieReviews_track{display:flex;gap:16px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 12px;scroll-padding-inline:4px;box-sizing:border-box;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
 .zombieReviews_track::-webkit-scrollbar{width:0;height:0;}
-.zombieReviews_slide{flex:0 0 calc((100% - 24px) / 3);scroll-snap-align:start;}
+.zombieReviews_slide{flex:0 0 calc((100% - 24px) / 3);scroll-snap-align:start;align-self:flex-start;height:auto;}
 @media (max-width: 980px){.zombieReviews_slide{flex-basis:calc((100% - 12px) / 2);}}
 @media (max-width: 640px){.zombieReviews_slide{flex-basis:100%;}}
 @media (max-width: 900px){.whyChoose_columns{grid-template-columns:1fr !important;}}
 @media (max-width: 640px){.zombieVideos_header,.zombieReviews_header{flex-direction:column;}.zombieVideos_buttons,.zombieReviews_buttons{position:static;top:auto;right:auto;transform:none;}}
-.zombieReviews_wrapper .dcReviewRow{display:flex;gap:16px;padding:18px 22px;background:#1D2128;border:none !important;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.18);height:100%;}
+.zombieReviews_wrapper .dcReviewRow{display:flex;gap:16px;padding:18px 22px;background:#1D2128;border:none !important;border-radius:10px;box-shadow:0 14px 30px rgba(0,0,0,.18);height:auto;align-items:flex-start;}
 .zombieReviews_wrapper .dcReviewAvatarImg{flex:0 0 46px;width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:center;background:rgba(255,255,255,.06);}
 .zombieReviews_wrapper .dcReviewBody{min-width:0;flex:1;display:flex;flex-direction:column;}
 .zombieReviews_wrapper .dcReviewHead{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:8px;}
@@ -1382,6 +1383,6 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js" integrity="sha256-7jvo3hkrl8sdc9HpXWuCux9rZYwPl8TvdX/DMZlu09M=" crossorigin="anonymous"></script>
 <script src="/zombie-supabase-auth.js?v=auth-pages-1" defer></script>
 <script src="/js/zombie-komerza-config.js?v=api-imgs-2"></script>
-<script src="/js/zombie-store.js?v=eur-1"></script>
+<script src="/js/zombie-store.js?v=mobile-1"></script>
 </body>
 </html>

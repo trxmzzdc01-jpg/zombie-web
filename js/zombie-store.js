@@ -858,9 +858,50 @@
     }
   }
 
+  function fitKomerzaEmbed() {
+    var frames = document.querySelectorAll(
+      'iframe[src*="checkout.komerza"], iframe[src*="komerza.com/embed"], iframe[src*="embed.komerza"]'
+    );
+    if (!frames.length) return;
+    document.documentElement.classList.add("zombie-embed-open");
+    var mobile = window.matchMedia("(max-width: 767px)").matches;
+    Array.prototype.forEach.call(frames, function (iframe) {
+      if (!mobile) return;
+      var w = Math.max(280, window.innerWidth - 16);
+      var h = Math.max(360, window.innerHeight - 24);
+      iframe.style.width = w + "px";
+      iframe.style.height = h + "px";
+      iframe.style.maxWidth = "100%";
+      iframe.style.maxHeight = "100dvh";
+      iframe.style.borderRadius = "12px";
+      var shell = iframe.parentElement;
+      if (shell && shell !== document.body) {
+        shell.style.display = "flex";
+        shell.style.alignItems = "center";
+        shell.style.justifyContent = "center";
+        shell.style.padding = "8px";
+        shell.style.boxSizing = "border-box";
+      }
+    });
+  }
+
+  function watchKomerzaEmbedClose() {
+    if (window.__zombieEmbedWatch) return;
+    window.__zombieEmbedWatch = true;
+    var obs = new MutationObserver(function () {
+      var open = !!document.querySelector(
+        'iframe[src*="checkout.komerza"], iframe[src*="komerza.com/embed"], iframe[src*="embed.komerza"]'
+      );
+      document.documentElement.classList.toggle("zombie-embed-open", open);
+      if (open) fitKomerzaEmbed();
+    });
+    obs.observe(document.documentElement, { childList: true, subtree: true });
+  }
+
   async function openEmbedCheckout(items) {
     await ensureSdk();
     await ensureEmbed();
+    watchKomerzaEmbedClose();
     var list = items;
     if (!list || !list.length) {
       list = (window.komerza.getBasket() || []).map(function (item) {
@@ -880,6 +921,10 @@
         items: list,
         theme: "dark"
       });
+      document.documentElement.classList.add("zombie-embed-open");
+      window.setTimeout(fitKomerzaEmbed, 50);
+      window.setTimeout(fitKomerzaEmbed, 300);
+      window.setTimeout(fitKomerzaEmbed, 800);
       return true;
     }
     window.location.href = "/cart/";
