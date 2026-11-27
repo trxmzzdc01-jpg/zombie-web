@@ -144,7 +144,18 @@
   async function getFormatter() {
     if (formatterCache) return formatterCache;
     await ensureSdk();
-    formatterCache = await window.komerza.createFormatter();
+    // Prefer Komerza formatter (now EUR on the store); fall back to hard EUR.
+    try {
+      formatterCache = await window.komerza.createFormatter();
+    } catch (err) {
+      formatterCache = null;
+    }
+    if (!formatterCache || typeof formatterCache.format !== "function") {
+      formatterCache = new Intl.NumberFormat("en-IE", {
+        style: "currency",
+        currency: "EUR"
+      });
+    }
     return formatterCache;
   }
 
