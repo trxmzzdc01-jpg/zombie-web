@@ -12,3 +12,9 @@ media/warzone-showcase.mp4
 media/apex-legends-cheats.mp4
 media/ai-aimbot-showcase.mp4
 api/_kmz-user.json
+
+.env*
+_git_push.sh
+_vercel_env.sh
+_vercel_setup.sh
+_redeploy.sh
