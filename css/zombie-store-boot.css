@@ -34,3 +34,34 @@
 [data-zombie-status-main].is-ready::after {
   content: none;
 }
+
+/* Product page: hide Kylo box/gallery until API images are painted */
+body[data-pagecontroller="product"] .cNexusProduct_primaryImage,
+body[data-pagecontroller="product"] .ccNexusPackage__images,
+body[data-zombie-product-page] .cNexusProduct_primaryImage,
+body[data-zombie-product-page] .ccNexusPackage__images {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: opacity 0.15s ease;
+}
+body.zombie-media-ready[data-pagecontroller="product"] .cNexusProduct_primaryImage,
+body.zombie-media-ready[data-pagecontroller="product"] .ccNexusPackage__images,
+body.zombie-media-ready[data-zombie-product-page] .cNexusProduct_primaryImage,
+body.zombie-media-ready[data-zombie-product-page] .ccNexusPackage__images {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* SEO / featured cards: hide Kylo box art until swapped to UGC */
+img[src*="/images/boxes/"]:not([data-zombie-box-ready]) {
+  opacity: 0 !important;
+  background: #16181f;
+  min-height: 180px;
+  object-fit: cover;
+  transition: opacity 0.15s ease;
+}
+img[src*="/images/boxes/"][data-zombie-box-ready],
+img[data-zombie-box-ready] {
+  opacity: 1 !important;
+  min-height: 0;
+}

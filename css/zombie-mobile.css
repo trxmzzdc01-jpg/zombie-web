@@ -1,5 +1,34 @@
 /* Phone layout fixes — hero, reviews, cart FAB, Komerza embed */
 
+/* Kylo box FOUC kill — must live in <head> CSS (this file) so first paint stays blank */
+body[data-pagecontroller="product"] .cNexusProduct_primaryImage,
+body[data-pagecontroller="product"] .ccNexusPackage__images,
+body[data-zombie-product-page] .cNexusProduct_primaryImage,
+body[data-zombie-product-page] .ccNexusPackage__images {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  transition: opacity 0.15s ease;
+}
+body.zombie-media-ready[data-pagecontroller="product"] .cNexusProduct_primaryImage,
+body.zombie-media-ready[data-pagecontroller="product"] .ccNexusPackage__images,
+body.zombie-media-ready[data-zombie-product-page] .cNexusProduct_primaryImage,
+body.zombie-media-ready[data-zombie-product-page] .ccNexusPackage__images {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+img[src*="/images/boxes/"]:not([data-zombie-box-ready]) {
+  opacity: 0 !important;
+  background: #16181f;
+  min-height: 180px;
+  object-fit: cover;
+  transition: opacity 0.15s ease;
+}
+img[src*="/images/boxes/"][data-zombie-box-ready],
+img[data-zombie-box-ready] {
+  opacity: 1 !important;
+  min-height: 0;
+}
+
 /* Hero marketing block only on the real homepage */
 body:not([data-pagename="home"]) .theme-header__hero {
   display: none !important;

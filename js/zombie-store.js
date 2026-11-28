@@ -556,6 +556,98 @@
     }) || null;
   }
 
+  function revealProductMedia(img, url) {
+    var done = false;
+    function finish() {
+      if (done) return;
+      done = true;
+      document.body.classList.add("zombie-media-ready");
+    }
+    if (!url) {
+      finish();
+      return;
+    }
+    if (img && img.complete && img.naturalWidth > 0) {
+      finish();
+      return;
+    }
+    if (img) {
+      img.addEventListener("load", finish, { once: true });
+      img.addEventListener("error", finish, { once: true });
+    }
+    setTimeout(finish, 2200);
+  }
+
+  /** Swap hardcoded Kylo /images/boxes/* art to Komerza UGC on SEO + featured cards */
+  async function mountBoxImages() {
+    var imgs = Array.prototype.slice.call(
+      document.querySelectorAll('img[src*="/images/boxes/"]')
+    );
+    if (!imgs.length) return;
+    // Product gallery is handled by mountProductPage (hide-until-ready)
+    if (
+      document.body.getAttribute("data-pagecontroller") === "product" ||
+      document.querySelector("[data-zombie-product-page]")
+    ) {
+      return;
+    }
+    function mark(img) {
+      img.setAttribute("data-zombie-box-ready", "");
+    }
+    try {
+      await ensureSdk();
+      await getStore();
+      var cache = Object.create(null);
+      await Promise.all(
+        imgs.map(function (img) {
+          var link =
+            img.closest('a[href*="/store/product/"]') ||
+            (function () {
+              var wrap = img.closest("li, article, .cNexusProduct, .ipsBox, .ipsDataItem");
+              return wrap && wrap.querySelector('a[href*="/store/product/"]');
+            })();
+          if (!link) {
+            mark(img);
+            return Promise.resolve();
+          }
+          var match = String(link.getAttribute("href") || "").match(
+            /\/store\/product\/([^/?#]+)/
+          );
+          if (!match) {
+            mark(img);
+            return Promise.resolve();
+          }
+          var key = decodeURIComponent(match[1]);
+          var pending =
+            cache[key] ||
+            (cache[key] = resolveProduct(key)
+              .then(function (product) {
+                return productImage(product) || "";
+              })
+              .catch(function () {
+                return "";
+              }));
+          return pending.then(function (url) {
+            if (!url) {
+              mark(img);
+              return;
+            }
+            function onPaint() {
+              mark(img);
+            }
+            img.addEventListener("load", onPaint, { once: true });
+            img.addEventListener("error", onPaint, { once: true });
+            img.src = url;
+            if (img.complete) onPaint();
+          });
+        })
+      );
+    } catch (err) {
+      console.warn("[zombie-store] box images", err);
+      imgs.forEach(mark);
+    }
+  }
+
   function qtyValue() {
     var input = document.querySelector("#cluster_input_quantity");
     var n = parseInt(input && input.value ? input.value : "1", 10);
@@ -639,7 +731,10 @@
       var thumbs =
         document.querySelector("[data-zombie-product-thumbs]") ||
         document.querySelector(".ccNexusPackage__images");
-      document.querySelectorAll(".cNexusProduct_primaryImage img, [data-zombie-product-image]").forEach(function (img) {
+      var mainImgs = document.querySelectorAll(
+        ".cNexusProduct_primaryImage img, [data-zombie-product-image]"
+      );
+      mainImgs.forEach(function (img) {
         img.src = imgUrl;
         img.alt = product.name;
       });
@@ -669,6 +764,7 @@
       if (typeof window.zombieGalleryRefresh === "function") {
         window.zombieGalleryRefresh();
       }
+      revealProductMedia(mainImgs[0], imgUrl);
 
       document.querySelectorAll(".productStatus ._status, [data-zombie-status]").forEach(function (el) {
         el.style.color = "#09ff00";
@@ -779,6 +875,7 @@
       console.warn("[zombie-store] product page", err);
       var title = document.querySelector("[data-zombie-product-title], .ccPackage_title");
       if (title) title.textContent = "Unable to load product";
+      document.body.classList.add("zombie-media-ready");
     }
   }
 
@@ -987,6 +1084,7 @@
       mountHomeCategories(),
       mountCategoryPage(),
       mountProductPage(),
+      mountBoxImages(),
       mountCartPage(),
       mountCheckoutPage(),
       mountStatusPage()
