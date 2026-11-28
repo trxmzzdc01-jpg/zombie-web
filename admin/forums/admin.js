@@ -62,15 +62,22 @@
     el.hidden = !on;
   }
 
+  function apiUrl(path) {
+    // Hit the serverless function directly — avoids trailingSlash 308s breaking POST.
+    var clean = String(path || "").replace(/\/+$/, "") || "/api/forums";
+    return "/api/forums-api/?path=" + encodeURIComponent(clean);
+  }
+
   async function api(path, opts) {
     opts = opts || {};
     var res;
     try {
-      res = await fetch(path, {
+      res = await fetch(apiUrl(path), {
         method: opts.method || "GET",
         headers: opts.body ? { "Content-Type": "application/json" } : undefined,
         body: opts.body ? JSON.stringify(opts.body) : undefined,
-        credentials: "same-origin"
+        credentials: "same-origin",
+        redirect: "follow"
       });
     } catch (e) {
       throw new Error("Cannot reach forums API");

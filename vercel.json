@@ -9,16 +9,29 @@
     { "source": "/api/komerza/products", "destination": "/api/komerza-products" },
     { "source": "/api/komerza/products/", "destination": "/api/komerza-products" },
 
-    { "source": "/api/forums", "destination": "/api/forums-api?path=/api/forums" },
-    { "source": "/api/forums/", "destination": "/api/forums-api?path=/api/forums" },
-    { "source": "/api/forums/:path*", "destination": "/api/forums-api?path=/api/forums/:path*" },
+    { "source": "/api/forums", "destination": "/api/forums-api/?path=/api/forums" },
+    { "source": "/api/forums/", "destination": "/api/forums-api/?path=/api/forums" },
+    { "source": "/api/forums/admin/login", "destination": "/api/forums-api/?path=/api/forums/admin/login" },
+    { "source": "/api/forums/admin/login/", "destination": "/api/forums-api/?path=/api/forums/admin/login" },
+    { "source": "/api/forums/admin/logout", "destination": "/api/forums-api/?path=/api/forums/admin/logout" },
+    { "source": "/api/forums/admin/logout/", "destination": "/api/forums-api/?path=/api/forums/admin/logout" },
+    { "source": "/api/forums/admin/session", "destination": "/api/forums-api/?path=/api/forums/admin/session" },
+    { "source": "/api/forums/admin/session/", "destination": "/api/forums-api/?path=/api/forums/admin/session" },
+    { "source": "/api/forums/admin/topics", "destination": "/api/forums-api/?path=/api/forums/admin/topics" },
+    { "source": "/api/forums/admin/topics/", "destination": "/api/forums-api/?path=/api/forums/admin/topics" },
+    { "source": "/api/forums/admin/topics/:id", "destination": "/api/forums-api/?path=/api/forums/admin/topics/:id" },
+    { "source": "/api/forums/admin/topics/:id/", "destination": "/api/forums-api/?path=/api/forums/admin/topics/:id" },
+    { "source": "/api/forums/admin/categories", "destination": "/api/forums-api/?path=/api/forums/admin/categories" },
+    { "source": "/api/forums/admin/categories/", "destination": "/api/forums-api/?path=/api/forums/admin/categories" },
+    { "source": "/api/forums/admin/categories/:id", "destination": "/api/forums-api/?path=/api/forums/admin/categories/:id" },
+    { "source": "/api/forums/admin/categories/:id/", "destination": "/api/forums-api/?path=/api/forums/admin/categories/:id" },
 
-    { "source": "/forums", "destination": "/api/forums-page?path=/forums/" },
-    { "source": "/forums/", "destination": "/api/forums-page?path=/forums/" },
-    { "source": "/forums/forum/:slug", "destination": "/api/forums-page?path=/forums/forum/:slug/" },
-    { "source": "/forums/forum/:slug/", "destination": "/api/forums-page?path=/forums/forum/:slug/" },
-    { "source": "/forums/topic/:slug", "destination": "/api/forums-page?path=/forums/topic/:slug/" },
-    { "source": "/forums/topic/:slug/", "destination": "/api/forums-page?path=/forums/topic/:slug/" }
+    { "source": "/forums", "destination": "/api/forums-page/?path=/forums/" },
+    { "source": "/forums/", "destination": "/api/forums-page/?path=/forums/" },
+    { "source": "/forums/forum/:slug", "destination": "/api/forums-page/?path=/forums/forum/:slug/" },
+    { "source": "/forums/forum/:slug/", "destination": "/api/forums-page/?path=/forums/forum/:slug/" },
+    { "source": "/forums/topic/:slug", "destination": "/api/forums-page/?path=/forums/topic/:slug/" },
+    { "source": "/forums/topic/:slug/", "destination": "/api/forums-page/?path=/forums/topic/:slug/" }
   ],
   "redirects": [
     {
