@@ -64,12 +64,17 @@
 
   async function api(path, opts) {
     opts = opts || {};
-    var res = await fetch(path, {
-      method: opts.method || "GET",
-      headers: opts.body ? { "Content-Type": "application/json" } : undefined,
-      body: opts.body ? JSON.stringify(opts.body) : undefined,
-      credentials: "same-origin"
-    });
+    var res;
+    try {
+      res = await fetch(path, {
+        method: opts.method || "GET",
+        headers: opts.body ? { "Content-Type": "application/json" } : undefined,
+        body: opts.body ? JSON.stringify(opts.body) : undefined,
+        credentials: "same-origin"
+      });
+    } catch (e) {
+      throw new Error("Cannot reach forums API");
+    }
     var json = await res.json().catch(function () {
       return {};
     });

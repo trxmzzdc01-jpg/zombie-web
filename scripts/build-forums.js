@@ -6,7 +6,7 @@ const fs = require("fs");
 const path = require("path");
 const dataApi = require("../lib/forums-data");
 const render = require("../lib/forums-render");
-const { injectForumsNav } = require("./forum-local");
+const { injectForumsNav } = require("../lib/forums-api-core");
 
 const ROOT = path.join(__dirname, "..");
 const FORUMS = path.join(ROOT, "forums");

@@ -7,7 +7,18 @@
     { "source": "/api/komerza/categories", "destination": "/api/komerza-categories" },
     { "source": "/api/komerza/categories/", "destination": "/api/komerza-categories" },
     { "source": "/api/komerza/products", "destination": "/api/komerza-products" },
-    { "source": "/api/komerza/products/", "destination": "/api/komerza-products" }
+    { "source": "/api/komerza/products/", "destination": "/api/komerza-products" },
+
+    { "source": "/api/forums", "destination": "/api/forums-api?path=/api/forums" },
+    { "source": "/api/forums/", "destination": "/api/forums-api?path=/api/forums" },
+    { "source": "/api/forums/:path*", "destination": "/api/forums-api?path=/api/forums/:path*" },
+
+    { "source": "/forums", "destination": "/api/forums-page?path=/forums/" },
+    { "source": "/forums/", "destination": "/api/forums-page?path=/forums/" },
+    { "source": "/forums/forum/:slug", "destination": "/api/forums-page?path=/forums/forum/:slug/" },
+    { "source": "/forums/forum/:slug/", "destination": "/api/forums-page?path=/forums/forum/:slug/" },
+    { "source": "/forums/topic/:slug", "destination": "/api/forums-page?path=/forums/topic/:slug/" },
+    { "source": "/forums/topic/:slug/", "destination": "/api/forums-page?path=/forums/topic/:slug/" }
   ],
   "redirects": [
     {
