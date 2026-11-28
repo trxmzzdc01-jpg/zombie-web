@@ -115,9 +115,38 @@ const PRODUCT_TEMPLATE = path.join(
   "index.html"
 );
 
+/** Localhost forum CMS (admin + live /forums). Optional — missing file = old redirect. */
+let forumLocal = null;
+try {
+  forumLocal = require("./forum-local");
+} catch (e) {
+  forumLocal = null;
+}
+
+function injectHtml(buf) {
+  if (!forumLocal || !forumLocal.injectForumsNav) return buf;
+  try {
+    const text = Buffer.isBuffer(buf) ? buf.toString("utf8") : String(buf);
+    if (!text.includes("<html") && !text.includes("<!DOCTYPE")) return buf;
+    return forumLocal.injectForumsNav(text);
+  } catch (e) {
+    return buf;
+  }
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://127.0.0.1:${PORT}`);
   const p = url.pathname;
+
+  if (forumLocal) {
+    try {
+      const handled = await forumLocal.handle(req, res, url);
+      if (handled) return;
+    } catch (e) {
+      console.error("[forum-local]", e);
+      return send(res, 500, String(e && e.message ? e.message : e));
+    }
+  }
 
   if (p === "/guides" || p === "/guides/" || p.startsWith("/guides/")) {
     res.writeHead(302, {
@@ -202,7 +231,7 @@ const server = http.createServer(async (req, res) => {
       : PRODUCT_TEMPLATE;
     fs.readFile(productFile, (readErr, data) => {
       if (readErr) return send(res, 500, "Product template missing");
-      send(res, 200, data, {
+      send(res, 200, injectHtml(data), {
         "Content-Type": "text/html; charset=utf-8",
         "Cache-Control": "no-cache",
       });
@@ -229,7 +258,9 @@ const server = http.createServer(async (req, res) => {
         (filePath.includes(".css")
           ? "text/css; charset=utf-8"
           : "application/octet-stream");
-      send(res, 200, data, {
+      const body =
+        mime.indexOf("text/html") === 0 ? injectHtml(data) : data;
+      send(res, 200, body, {
         "Content-Type": mime,
         "Cache-Control": "no-cache",
       });
@@ -239,4 +270,8 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, "127.0.0.1", () => {
   console.log(`Zombie mirror → http://127.0.0.1:${PORT}`);
+  if (forumLocal) {
+    console.log(`Forums (local)  → http://127.0.0.1:${PORT}/forums/`);
+    console.log(`Forum admin     → http://127.0.0.1:${PORT}/admin/forums/`);
+  }
 });

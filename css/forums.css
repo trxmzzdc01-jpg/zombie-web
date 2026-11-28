@@ -106,7 +106,8 @@
 
 /* Page links on topic lists */
 .kf-pager { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0; }
-.kf-page { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 36px; height: 36px; padding: 0 10px;
+.kf-page, button.kf-page { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 36px; height: 36px; padding: 0 10px;
+  appearance: none; border: 0; cursor: pointer; font: inherit;
   border-radius: 8px; background: var(--kf-card); color: #c9cfdb !important; font: 600 13px/1 Inter, sans-serif;
   text-decoration: none !important; transition: background .15s, color .15s; }
 a.kf-page:hover { background: rgba(var(--theme-area_background_lighter, 44, 49, 61), 1); color: #fff !important; }
@@ -135,8 +136,9 @@ a.kf-page:hover { background: rgba(var(--theme-area_background_lighter, 44, 49, 
 
 /* Product showcases: category chips, video grid, player */
 .kf-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
-.kf-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--kf-card);
-  color: #c9cfdb !important; font: 600 13px/1 Inter, sans-serif; text-decoration: none !important; transition: background .15s, color .15s; }
+.kf-chip, button.kf-chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--kf-card);
+  color: #c9cfdb !important; font: 600 13px/1 Inter, sans-serif; text-decoration: none !important; transition: background .15s, color .15s;
+  appearance: none; border: 0; cursor: pointer; }
 .kf-chip:hover { color: #fff !important; background: rgba(var(--theme-area_background_lighter, 44, 49, 61), 1); }
 .kf-chip.is-active { background: var(--kf-accent); color: #fff !important; }
 .kf-chip__n { padding: 3px 7px; border-radius: 999px; background: rgba(255, 255, 255, .08); font-size: 11px; }

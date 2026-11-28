@@ -18,3 +18,10 @@ _git_push.sh
 _vercel_env.sh
 _vercel_setup.sh
 _redeploy.sh
+
+# Localhost-only forum CMS — keep off GitHub / Vercel until you're ready
+data/forums.json
+lib/forums-data.js
+lib/forums-render.js
+scripts/forum-local.js
+admin/forums/

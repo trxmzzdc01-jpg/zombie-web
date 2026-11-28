@@ -3,7 +3,7 @@
 (function () {
   var root = document.getElementById('zombieForums');
   if (!root) return;
-  var DEFAULT_AVATAR = '/images/favcion.png';
+  var DEFAULT_AVATAR = '/images/avatars/methax.webp';
 
   function ago(iso) {
     var t = new Date(iso).getTime();
