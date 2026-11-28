@@ -165,4 +165,25 @@
 
   var hint = applyClass();
   schedulePaint(hint);
+
+  // Forums nav — insert before Reviews when missing (covers store/SEO pages).
+  function ensureForumsNav() {
+    if (document.querySelector('a[href="/forums/"], a[href="forums/"]')) return;
+    var reviews = document.getElementById("elNavSecondary_43");
+    if (!reviews || !reviews.parentNode) return;
+    var li = document.createElement("li");
+    li.setAttribute("data", "forum-live");
+    li.id = "elNavSecondary_forums";
+    li.setAttribute("data-role", "navBarItem");
+    li.innerHTML =
+      '<a href="/forums/" data-navItem-id="forums">' +
+      '<div class="_icon"><i class="fa-solid fa-comments"></i></div>' +
+      '<span class="itemTitle">Forums</span></a>';
+    reviews.parentNode.insertBefore(li, reviews);
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", ensureForumsNav);
+  } else {
+    ensureForumsNav();
+  }
 })();

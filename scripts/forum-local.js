@@ -1,7 +1,6 @@
 /**
- * Localhost-only forum CMS + admin.
- * Loaded by scripts/dev-server.js when this file exists.
- * Do NOT deploy / push this stack to production unless you mean to.
+ * Forum CMS + admin API.
+ * Loaded by scripts/dev-server.js. Static pages are also baked via scripts/build-forums.js for Vercel.
  */
 const fs = require("fs");
 const path = require("path");

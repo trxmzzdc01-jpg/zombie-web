@@ -1,7 +1,7 @@
 {
   "meta": {
     "updatedAt": "2026-11-28T20:26:12.397Z",
-    "note": "Local-only forum CMS. Edit via /admin/forums/ — not deployed to production.",
+    "note": "Forum CMS. Edit via /admin/forums/ on the Node server; run npm run build:forums before deploy.",
     "showcaseImport": {
       "checked": 85,
       "valid": 20,

@@ -19,16 +19,6 @@
       "source": "/guides/(.*)",
       "destination": "https://zombie-setup.vercel.app/",
       "permanent": false
-    },
-    {
-      "source": "/forums",
-      "destination": "/",
-      "permanent": false
-    },
-    {
-      "source": "/forums/(.*)",
-      "destination": "/",
-      "permanent": false
     }
   ],
   "headers": [

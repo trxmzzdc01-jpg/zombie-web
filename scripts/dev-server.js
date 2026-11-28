@@ -115,7 +115,7 @@ const PRODUCT_TEMPLATE = path.join(
   "index.html"
 );
 
-/** Localhost forum CMS (admin + live /forums). Optional — missing file = old redirect. */
+/** Forum CMS (admin + live /forums). Optional — missing file = static /forums HTML. */
 let forumLocal = null;
 try {
   forumLocal = require("./forum-local");
@@ -151,14 +151,6 @@ const server = http.createServer(async (req, res) => {
   if (p === "/guides" || p === "/guides/" || p.startsWith("/guides/")) {
     res.writeHead(302, {
       Location: "https://zombie-setup.vercel.app/",
-      "Cache-Control": "no-store",
-    });
-    return res.end();
-  }
-
-  if (p === "/forums" || p === "/forums/" || p.startsWith("/forums/")) {
-    res.writeHead(302, {
-      Location: "/",
       "Cache-Control": "no-store",
     });
     return res.end();
