@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forum Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/admin/forums/admin.css?v=8">
+</head>
+<body>
+  <div id="loginView" class="login-shell">
+    <form id="loginForm" class="login-card">
+      <h1>Forum Admin</h1>
+      <label>Password
+        <input type="password" id="password" autocomplete="current-password" required>
+      </label>
+      <button class="btn" type="submit">Enter</button>
+      <p class="err" id="loginErr" hidden></p>
+    </form>
+  </div>
+
+  <div id="appView" hidden>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <strong>Forum Admin</strong>
+            <em>localhost</em>
+          </div>
+        </div>
+        <nav class="topnav" role="tablist">
+          <button type="button" class="nav-btn is-active" data-panel="topics">Topics</button>
+          <button type="button" class="nav-btn" data-panel="showcases">Youtube videos</button>
+          <button type="button" class="nav-btn" data-panel="categories">Categories</button>
+          <button type="button" class="nav-btn" data-panel="help">Help</button>
+        </nav>
+        <div class="top-actions">
+          <a class="btn ghost" href="/forums/" target="_blank">Open forums</a>
+          <button type="button" class="btn ghost" id="logoutBtn">Log out</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel is-active" data-panel-view="topics">
+        <div class="page-head">
+          <div>
+            <h2>Topics</h2>
+            <p class="muted">Create or edit posts. Pick profile, category, body, optional YouTube.</p>
+          </div>
+          <button type="button" class="btn" id="newTopicBtn">New topic</button>
+        </div>
+
+        <div class="workspace">
+          <aside class="rail box">
+            <div class="box-head">
+              <h3>All topics</h3>
+              <select id="topicFilter" class="select-sm">
+                <option value="">All categories</option>
+              </select>
+            </div>
+            <div id="topicList" class="item-list"></div>
+          </aside>
+
+          <section class="editor box">
+            <div class="box-head">
+              <h3 id="editorTitle">New topic</h3>
+            </div>
+            <form id="topicForm" class="form">
+              <input type="hidden" id="topicId">
+              <input type="hidden" id="author" value="Methax">
+              <input type="hidden" id="authorRole" value="Zombie Services Owner">
+              <input type="hidden" id="avatar" value="/images/avatars/methax.webp">
+
+              <label>Title
+                <input type="text" id="title" required maxlength="160" placeholder="Topic title">
+              </label>
+              <label>Category
+                <select id="forumId" required></select>
+              </label>
+
+              <div class="field">
+                <span class="field-label">Profile</span>
+                <div class="picker picker--profiles" id="topicProfilePicker" data-target-author="author" data-target-avatar="avatar" data-target-role="authorRole"></div>
+              </div>
+
+              <label class="switch-row"><input type="checkbox" id="pinned"><span>Pin to top of category</span></label>
+              <label>YouTube link <span class="hint">optional</span>
+                <input type="url" id="youtubeUrl" placeholder="https://www.youtube.com/watch?v=...">
+              </label>
+              <label>Post text
+                <textarea id="bodyHtml" rows="10" placeholder="Write the post in normal text. New line = new paragraph."></textarea>
+              </label>
+              <div class="actions">
+                <button class="btn" type="submit">Save</button>
+                <button class="btn ghost" type="button" id="resetBtn">Clear</button>
+                <button class="btn danger" type="button" id="deleteBtn" hidden>Delete</button>
+              </div>
+              <p class="ok" id="saveOk" hidden></p>
+              <p class="err" id="saveErr" hidden></p>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel" data-panel-view="showcases">
+        <div class="page-head">
+          <div>
+            <h2>Youtube videos</h2>
+            <p class="muted">Add a link, pick the game, done. Shows on Product Showcases with game filters.</p>
+          </div>
+        </div>
+
+        <div class="workspace workspace--cats">
+          <section class="box">
+            <div class="box-head"><h3>Add video</h3></div>
+            <form id="showcaseForm" class="form">
+              <input type="hidden" id="showcaseId">
+              <input type="hidden" id="showcaseAuthor" value="Methax">
+              <input type="hidden" id="showcaseAvatar" value="/images/avatars/methax.webp">
+              <input type="hidden" id="showcaseRole" value="Zombie Services Owner">
+              <input type="hidden" id="showcaseTag" value="Fortnite">
+
+              <label>Title
+                <input type="text" id="showcaseTitle" required placeholder="Fortnite cheats in action">
+              </label>
+              <label>YouTube link
+                <input type="url" id="showcaseYoutube" required placeholder="https://www.youtube.com/watch?v=...">
+              </label>
+
+              <div class="field">
+                <span class="field-label">Game</span>
+                <div class="picker picker--games" id="showcaseGamePicker"></div>
+              </div>
+
+              <div class="field">
+                <span class="field-label">Profile</span>
+                <div class="picker picker--profiles" id="showcaseProfilePicker" data-target-author="showcaseAuthor" data-target-avatar="showcaseAvatar" data-target-role="showcaseRole"></div>
+              </div>
+
+              <label class="switch-row"><input type="checkbox" id="showcasePinned" checked><span>Pin to top</span></label>
+              <div class="actions">
+                <button class="btn" type="submit">Save video</button>
+                <button class="btn ghost" type="button" id="showcaseClearBtn">Clear</button>
+                <button class="btn danger" type="button" id="showcaseDeleteBtn" hidden>Delete</button>
+              </div>
+              <p class="ok" id="showcaseOk" hidden></p>
+              <p class="err" id="showcaseErr" hidden></p>
+            </form>
+          </section>
+
+          <section class="box">
+            <div class="box-head"><h3>Current videos</h3></div>
+            <div id="showcaseList" class="item-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel" data-panel-view="categories">
+        <div class="page-head">
+          <div>
+            <h2>Categories</h2>
+            <p class="muted">Groups are the big home cards. Sections sit inside a group and hold topics.</p>
+          </div>
+        </div>
+
+        <div class="workspace workspace--cats">
+          <section class="box">
+            <div class="box-head"><h3>Create</h3></div>
+            <form id="catCreateForm" class="form">
+              <input type="hidden" id="catIcon" value="fa-folder">
+              <label>Name
+                <input type="text" id="catTitle" required placeholder="e.g. Patch Notes">
+              </label>
+              <label>What are you creating?
+                <select id="catType">
+                  <option value="section">Section — a folder under a home card</option>
+                  <option value="group">Home card — big card on /forums/</option>
+                </select>
+              </label>
+              <label id="catParentWrap">Lives under this home card
+                <select id="catParent"></select>
+                <span class="hint">Topics go in sections. Sections sit under News &amp; Support or Community.</span>
+              </label>
+
+              <div class="field">
+                <span class="field-label">Pick an icon</span>
+                <div class="picker picker--icons" id="catIconPicker" data-target="catIcon"></div>
+              </div>
+
+              <button class="btn" type="submit">Create</button>
+              <p class="ok" id="catOk" hidden></p>
+              <p class="err" id="catErr" hidden></p>
+            </form>
+          </section>
+
+          <section class="box">
+            <div class="box-head"><h3>Existing</h3></div>
+            <div id="catList" class="cat-tree"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="panel" data-panel-view="help">
+        <div class="page-head">
+          <div>
+            <h2>Help</h2>
+            <p class="muted">How this local forum CMS fits together.</p>
+          </div>
+        </div>
+        <div class="box help-box">
+          <ol>
+            <li><strong>Profiles:</strong> Methax = Owner, Trx = Administrator. Click the card to choose.</li>
+            <li><strong>Icons:</strong> click a preview when creating a category.</li>
+            <li><strong>Youtube videos:</strong> pick a game + paste a link. Public page filters by game.</li>
+            <li>Saves to <code>data/forums.json</code> on this machine only.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/admin/forums/admin.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,752 @@
+{
+  "meta": {
+    "updatedAt": "2026-11-28T20:26:12.397Z",
+    "note": "Local-only forum CMS. Edit via /admin/forums/ — not deployed to production.",
+    "showcaseImport": {
+      "checked": 85,
+      "valid": 20,
+      "dead": 65,
+      "deadIds": [
+        "ffSUJuRP6wE",
+        "51SIwoRiTKk",
+        "EJynTCi7wlU",
+        "OAksTuZLqes",
+        "lop2YF39J14",
+        "qyr2_Anlbms",
+        "39Vr-AjUTmY",
+        "Uqm3PdNYqQQ",
+        "6FZmfCFu2gQ",
+        "mH05Cebp8Sk",
+        "8o8GvJuNKiM",
+        "nHluamCWNIs",
+        "Mh98K5_KF-8",
+        "NI_WI0UVYLk",
+        "g88EpECB7tM",
+        "PN4-jtYdLow",
+        "235SOaRAV6E",
+        "yWl2aegVxHk",
+        "9utgc3c16MA",
+        "WfjoA9GWd4M",
+        "fxkyttf1LB0",
+        "smmEBk8ioDg",
+        "qXS34Fvdz7Q",
+        "jYHN0-Fau8M",
+        "snpxH4K_ymg",
+        "ac1ErUBSIR0",
+        "gee5ERu6-IM",
+        "DVIkFg7IusY",
+        "etiqBwjSq44",
+        "XkEM1gulu-8",
+        "sa45MnJnz_Q",
+        "flLbxNuX6b8",
+        "fWy2NULXflc",
+        "vCdKAWypEQ8",
+        "DLnu32gn6Sc",
+        "EmCAQ9K9FQw",
+        "g-b3oXaVhWw",
+        "0J37Zs9S8cI",
+        "QTkaP7qUQMg",
+        "umHkO_mHTcA",
+        "fnLP2DfhVVw",
+        "ENaast_a9L0",
+        "3d25n6fzPnY",
+        "xS-_FeUW8O0",
+        "L5bQX_LmwZQ",
+        "UiHI2_eqINc",
+        "IFDhsLMKRl4",
+        "F9YeVx0JLJM",
+        "5UTo7ui2zDs",
+        "OW_DwEPn6hg",
+        "8eicRxUfcDI",
+        "Ld10sniFGjo",
+        "pHP-eju4UJg",
+        "pu51K0qtfgM",
+        "Dqt5f2ZDcVU",
+        "sCujfs0d2RA",
+        "s_U0u8uzGxE",
+        "YkpLFvj7F6U",
+        "BcV8vaHvYwM",
+        "wlF2PIEd1Xc",
+        "A9biAqvBCmE",
+        "us0zy55jeTk",
+        "0yK6nHwaUDw",
+        "plpWzbLLoVk",
+        "ER7nrq0UrH8"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "news-support",
+      "slug": "announcements-feedback",
+      "title": "News & Support",
+      "icon": "fa-bullhorn",
+      "cardImg": "megaphone",
+      "order": 1,
+      "isGroup": true,
+      "children": [
+        "announcements",
+        "product-updates",
+        "support"
+      ]
+    },
+    {
+      "id": "announcements",
+      "slug": "announcements",
+      "title": "Announcements",
+      "icon": "fa-newspaper",
+      "parentId": "news-support",
+      "order": 1
+    },
+    {
+      "id": "product-updates",
+      "slug": "product-updates",
+      "title": "Product Updates",
+      "icon": "fa-arrows-rotate",
+      "parentId": "news-support",
+      "order": 2
+    },
+    {
+      "id": "support",
+      "slug": "support",
+      "title": "Support",
+      "icon": "fa-headset",
+      "parentId": "news-support",
+      "order": 3
+    },
+    {
+      "id": "community",
+      "slug": "community",
+      "title": "Community",
+      "icon": "fa-comments",
+      "cardImg": "chat",
+      "order": 2,
+      "isGroup": true,
+      "children": [
+        "product-configs",
+        "product-showcases",
+        "blogs"
+      ]
+    },
+    {
+      "id": "product-configs",
+      "slug": "product-configs",
+      "title": "Product Configs",
+      "icon": "fa-sliders",
+      "parentId": "community",
+      "order": 1
+    },
+    {
+      "id": "product-showcases",
+      "slug": "product-showcases",
+      "title": "Product Showcases",
+      "icon": "fa-circle-play",
+      "parentId": "community",
+      "order": 2
+    },
+    {
+      "id": "blogs",
+      "slug": "blogs",
+      "title": "Blogs",
+      "icon": "fa-pen-nib",
+      "parentId": "community",
+      "order": 3
+    }
+  ],
+  "topics": [
+    {
+      "id": 320,
+      "slug": "320-thanksgiving-black-friday-sale",
+      "forumId": "announcements",
+      "title": "THANKSGIVING / BLACK FRIDAY SALE ✨",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-27T14:57:34.298Z",
+      "updatedAt": "2026-11-27T14:57:34.298Z",
+      "pinned": true,
+      "bodyHtml": "<p>Get <strong>20% OFF</strong> your order with code <code>BLACKFRIDAY20</code> at checkout. Ends December 1st. Don't miss it!</p>\n<p>Also make sure to join our black friday giveaway on Discord. 🎉</p>"
+    },
+    {
+      "id": 322,
+      "slug": "322-i-tried-the-best-arc-raiders-cheats-in-2026",
+      "forumId": "blogs",
+      "title": "I Tried The BEST ARC RAIDERS CHEATS in 2026...🏆",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-27T18:14:31.808Z",
+      "updatedAt": "2026-11-27T18:14:31.808Z",
+      "pinned": false,
+      "bodyHtml": "<p>A look at the best ARC Raiders cheats available in 2026 — aimbot, ESP, radar, and more.</p>"
+    },
+    {
+      "id": 105,
+      "slug": "105-how-to-leave-a-review",
+      "forumId": "announcements",
+      "title": "How to leave a review",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-10-01T12:00:00.000Z",
+      "updatedAt": "2026-10-01T12:00:00.000Z",
+      "pinned": false,
+      "bodyHtml": "<p>Leave a review on the <a href=\"/reviews/\">Reviews</a> page after purchasing. Honest feedback helps the community.</p>"
+    },
+    {
+      "id": 107,
+      "slug": "107-join-the-zombie-discord-community",
+      "forumId": "blogs",
+      "title": "Join the Zombie Discord community",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-09-01T12:00:00.000Z",
+      "updatedAt": "2026-09-01T12:00:00.000Z",
+      "pinned": true,
+      "bodyHtml": "<p>Join our Discord for support, status updates, and community chat: <a href=\"https://discord.gg/5cgbDGFmUy\" target=\"_blank\" rel=\"noopener\">discord.gg/5cgbDGFmUy</a></p>"
+    },
+    {
+      "id": 401,
+      "slug": "401-do-fortnite-cheats-work-pro-player-finds-out-insane",
+      "forumId": "product-showcases",
+      "title": "Do Fortnite Cheats Work? Pro Player Finds Out... (INSANE)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:54:20.262Z",
+      "updatedAt": "2026-11-28T19:54:20.262Z",
+      "pinned": true,
+      "youtubeId": "Off0FCjHd3c",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>Do Fortnite Cheats Work? Pro Player Finds Out... (INSANE)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/Off0FCjHd3c\" title=\"Do Fortnite Cheats Work? Pro Player Finds Out... (INSANE)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 402,
+      "slug": "402-i-tried-the-best-fortnite-cheats-in-a-solo-cashcup-tournament-200",
+      "forumId": "product-showcases",
+      "title": "I Tried The BEST Fortnite Cheats In a Solo Cashcup Tournament... (+$200) 🏆",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:55:20.262Z",
+      "updatedAt": "2026-11-28T19:55:20.262Z",
+      "pinned": true,
+      "youtubeId": "_2RdFQrHea8",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried The BEST Fortnite Cheats In a Solo Cashcup Tournament... (+$200) 🏆</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/_2RdFQrHea8\" title=\"I Tried The BEST Fortnite Cheats In a Solo Cashcup Tournament... (+$200) 🏆\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 403,
+      "slug": "403-rust-cheats-that-are-actually-undetected-rust-cheat",
+      "forumId": "product-showcases",
+      "title": "Rust Cheats That Are Actually Undetected... (Rust Cheat)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:56:20.262Z",
+      "updatedAt": "2026-11-28T19:56:20.262Z",
+      "pinned": true,
+      "youtubeId": "5AYtlBj6UUc",
+      "tags": [
+        "Rust"
+      ],
+      "bodyHtml": "<p>Rust Cheats That Are Actually Undetected... (Rust Cheat)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/5AYtlBj6UUc\" title=\"Rust Cheats That Are Actually Undetected... (Rust Cheat)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Rust"
+    },
+    {
+      "id": 404,
+      "slug": "404-i-tried-premium-fortnite-cheats-the-results-shocked-me",
+      "forumId": "product-showcases",
+      "title": "I Tried **Premium** Fortnite CHEATS... The Results Shocked Me",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:57:20.262Z",
+      "updatedAt": "2026-11-28T19:57:20.262Z",
+      "pinned": true,
+      "youtubeId": "K91ymKoqHS0",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried **Premium** Fortnite CHEATS... The Results Shocked Me</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/K91ymKoqHS0\" title=\"I Tried **Premium** Fortnite CHEATS... The Results Shocked Me\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 405,
+      "slug": "405-i-tested-the-safest-fortnite-cheats-on-the-market",
+      "forumId": "product-showcases",
+      "title": "I Tested The SAFEST Fortnite Cheats On The Market 🏆",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:58:20.262Z",
+      "updatedAt": "2026-11-28T19:58:20.262Z",
+      "pinned": true,
+      "youtubeId": "awUW4gtD2qo",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tested The SAFEST Fortnite Cheats On The Market 🏆</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/awUW4gtD2qo\" title=\"I Tested The SAFEST Fortnite Cheats On The Market 🏆\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 406,
+      "slug": "406-how-i-dominate-fortnite-tournaments-and-get-unreal-best-private-aimbot",
+      "forumId": "product-showcases",
+      "title": "How I DOMINATE Fortnite Tournaments And Get Unreal... 🤫 (Best Private Aimbot)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T19:59:20.262Z",
+      "updatedAt": "2026-11-28T19:59:20.262Z",
+      "pinned": true,
+      "youtubeId": "Swyv3XcoifA",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>How I DOMINATE Fortnite Tournaments And Get Unreal... 🤫 (Best Private Aimbot)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/Swyv3XcoifA\" title=\"How I DOMINATE Fortnite Tournaments And Get Unreal... 🤫 (Best Private Aimbot)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 407,
+      "slug": "407-using-aimbot-in-reload-ranked-zombie-cheats",
+      "forumId": "product-showcases",
+      "title": "Using Aimbot In Reload Ranked (Zombie Cheats)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:00:20.262Z",
+      "updatedAt": "2026-11-28T20:00:20.262Z",
+      "pinned": true,
+      "youtubeId": "4_QDJyS5UCw",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>Using Aimbot In Reload Ranked (Zombie Cheats)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/4_QDJyS5UCw\" title=\"Using Aimbot In Reload Ranked (Zombie Cheats)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 408,
+      "slug": "408-testing-the-best-fortnite-cheats-so-you-don-t-have-to",
+      "forumId": "product-showcases",
+      "title": "Testing The BEST Fortnite Cheats So You Don't Have To",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:01:20.262Z",
+      "updatedAt": "2026-11-28T20:01:20.262Z",
+      "pinned": true,
+      "youtubeId": "2LAc7iMTlgk",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>Testing The BEST Fortnite Cheats So You Don't Have To</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/2LAc7iMTlgk\" title=\"Testing The BEST Fortnite Cheats So You Don't Have To\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 409,
+      "slug": "409-i-tried-fortnite-cheats-on-my-main-account-insane-results",
+      "forumId": "product-showcases",
+      "title": "I Tried Fortnite CHEATS On my Main Account… (Insane Results)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:02:20.262Z",
+      "updatedAt": "2026-11-28T20:02:20.262Z",
+      "pinned": false,
+      "youtubeId": "Cs1MAq9HiyM",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried Fortnite CHEATS On my Main Account… (Insane Results)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/Cs1MAq9HiyM\" title=\"I Tried Fortnite CHEATS On my Main Account… (Insane Results)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 410,
+      "slug": "410-i-tried-the-best-fortnite-cheats-in-2026",
+      "forumId": "product-showcases",
+      "title": "I Tried The BEST Fortnite Cheats In 2026...",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:03:20.262Z",
+      "updatedAt": "2026-11-28T20:03:20.262Z",
+      "pinned": false,
+      "youtubeId": "6tOgPXGrdfc",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried The BEST Fortnite Cheats In 2026...</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/6tOgPXGrdfc\" title=\"I Tried The BEST Fortnite Cheats In 2026...\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 411,
+      "slug": "411-fortnite-cheats-have-gone-too-far-i-joined-them",
+      "forumId": "product-showcases",
+      "title": "Fortnite Cheats Have Gone Too Far... (I Joined Them)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:04:20.263Z",
+      "updatedAt": "2026-11-28T20:04:20.263Z",
+      "pinned": false,
+      "youtubeId": "IUdhAXhPY9w",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>Fortnite Cheats Have Gone Too Far... (I Joined Them)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/IUdhAXhPY9w\" title=\"Fortnite Cheats Have Gone Too Far... (I Joined Them)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 412,
+      "slug": "412-i-tried-the-best-fortnite-cheats-in-2026-insane",
+      "forumId": "product-showcases",
+      "title": "I Tried The Best Fortnite Cheats In 2026....🎯 (INSANE)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:05:20.263Z",
+      "updatedAt": "2026-11-28T20:05:20.263Z",
+      "pinned": false,
+      "youtubeId": "6sLHSHrjXMo",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried The Best Fortnite Cheats In 2026....🎯 (INSANE)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/6sLHSHrjXMo\" title=\"I Tried The Best Fortnite Cheats In 2026....🎯 (INSANE)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 413,
+      "slug": "413-i-tried-the-top-fortnite-cheats-in-2026",
+      "forumId": "product-showcases",
+      "title": "I tried the TOP Fortnite Cheats in 2026...",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:06:20.263Z",
+      "updatedAt": "2026-11-28T20:06:20.263Z",
+      "pinned": false,
+      "youtubeId": "4g2yOPwvgL8",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I tried the TOP Fortnite Cheats in 2026...</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/4g2yOPwvgL8\" title=\"I tried the TOP Fortnite Cheats in 2026...\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 414,
+      "slug": "414-i-tried-the-new-best-fortnite-cheats-zombie-showcase",
+      "forumId": "product-showcases",
+      "title": "I Tried the New BEST Fortnite Cheats... (Zombie Showcase)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:07:20.263Z",
+      "updatedAt": "2026-11-28T20:07:20.263Z",
+      "pinned": false,
+      "youtubeId": "RSgZdzuMOPc",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried the New BEST Fortnite Cheats... (Zombie Showcase)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/RSgZdzuMOPc\" title=\"I Tried the New BEST Fortnite Cheats... (Zombie Showcase)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 415,
+      "slug": "415-i-tried-viral-fortnite-cheats-in-unreal-lobbies-fortnite-cheat",
+      "forumId": "product-showcases",
+      "title": "I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:08:20.263Z",
+      "updatedAt": "2026-11-28T20:08:20.263Z",
+      "pinned": false,
+      "youtubeId": "AJFq0WrjjVA",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/AJFq0WrjjVA\" title=\"I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 416,
+      "slug": "416-these-fortnite-cheats-are-insane-showcase",
+      "forumId": "product-showcases",
+      "title": "These Fortnite Cheats Are INSANE! (Showcase)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:09:20.263Z",
+      "updatedAt": "2026-11-28T20:09:20.263Z",
+      "pinned": false,
+      "youtubeId": "8vT1mI4nNEQ",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>These Fortnite Cheats Are INSANE! (Showcase)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/8vT1mI4nNEQ\" title=\"These Fortnite Cheats Are INSANE! (Showcase)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 417,
+      "slug": "417-undetected-fortnite-cheats-got-me-from-unranked-to-unreal-no-ban",
+      "forumId": "product-showcases",
+      "title": "UNDETECTED Fortnite Cheats Got Me From UNRANKED To UNREAL... (NO BAN)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:10:20.263Z",
+      "updatedAt": "2026-11-28T20:10:20.263Z",
+      "pinned": false,
+      "youtubeId": "B0Ta9VlLUOI",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>UNDETECTED Fortnite Cheats Got Me From UNRANKED To UNREAL... (NO BAN)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/B0Ta9VlLUOI\" title=\"UNDETECTED Fortnite Cheats Got Me From UNRANKED To UNREAL... (NO BAN)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 418,
+      "slug": "418-i-tried-viral-fortnite-cheats-in-unreal-lobbies-fortnite-cheat",
+      "forumId": "product-showcases",
+      "title": "I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:11:20.263Z",
+      "updatedAt": "2026-11-28T20:11:20.263Z",
+      "pinned": false,
+      "youtubeId": "ASuTGNy9J6s",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/ASuTGNy9J6s\" title=\"I Tried Viral Fortnite Cheats In Unreal Lobbies.. (Fortnite Cheat)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 419,
+      "slug": "419-i-used-the-best-rust-cheats-to-wipe-2-zergs-at-once-total-dominaton",
+      "forumId": "product-showcases",
+      "title": "I Used The BEST RUST CHEATS To WIPE 2 ZERGS At Once! 😈 (Total Dominaton)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:12:20.263Z",
+      "updatedAt": "2026-11-28T20:12:20.263Z",
+      "pinned": false,
+      "youtubeId": "E7G1J5wlt_o",
+      "tags": [
+        "Rust"
+      ],
+      "bodyHtml": "<p>I Used The BEST RUST CHEATS To WIPE 2 ZERGS At Once! 😈 (Total Dominaton)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/E7G1J5wlt_o\" title=\"I Used The BEST RUST CHEATS To WIPE 2 ZERGS At Once! 😈 (Total Dominaton)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Rust"
+    },
+    {
+      "id": 420,
+      "slug": "420-using-fortnite-cheats-in-ranked-reload-way-too-easy",
+      "forumId": "product-showcases",
+      "title": "Using Fortnite Cheats In Ranked Reload... (WAY TOO EASY)",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-28T20:13:20.263Z",
+      "updatedAt": "2026-11-28T20:13:20.263Z",
+      "pinned": false,
+      "youtubeId": "-Y5m5Z2eQu4",
+      "tags": [
+        "Fortnite"
+      ],
+      "bodyHtml": "<p>Using Fortnite Cheats In Ranked Reload... (WAY TOO EASY)</p>\n<div class=\"kf-player\"><iframe src=\"https://www.youtube.com/embed/-Y5m5Z2eQu4\" title=\"Using Fortnite Cheats In Ranked Reload... (WAY TOO EASY)\" loading=\"lazy\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" allowfullscreen></iframe></div>",
+      "game": "Fortnite"
+    },
+    {
+      "id": 421,
+      "slug": "421-meet-the-team-trx-is-online",
+      "forumId": "announcements",
+      "title": "Meet the team — Trx is online",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-28T20:26:12.396Z",
+      "updatedAt": "2026-11-28T20:26:12.397Z",
+      "pinned": true,
+      "bodyHtml": "<p>Hey everyone — <strong>Trx</strong> here.</p><p>I help run support and keep product updates moving. If you need a hand on Discord or in forums, ping me.</p><p>Glad to be here. Let us know what you want to see next.</p>"
+    },
+    {
+      "id": 422,
+      "slug": "422-fortnite-ultimate-update-v314",
+      "forumId": "product-updates",
+      "title": "Fortnite Ultimate Update v314",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-27T20:26:12.397Z",
+      "updatedAt": "2026-11-27T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Aimbot + ESP tuned for current Fortnite patch</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 423,
+      "slug": "423-rust-delta-update",
+      "forumId": "product-updates",
+      "title": "Rust Delta Update",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-27T20:26:12.397Z",
+      "updatedAt": "2026-11-27T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Recoil + ESP offsets refreshed</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 424,
+      "slug": "424-arc-raiders-internal-update-1-0-7",
+      "forumId": "product-updates",
+      "title": "ARC Raiders Internal Update 1.0.7",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-26T20:26:12.397Z",
+      "updatedAt": "2026-11-26T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Internal rebuilt for latest ARC Raiders build</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 425,
+      "slug": "425-arc-raiders-external-update-v11-56",
+      "forumId": "product-updates",
+      "title": "ARC Raiders External Update v11.56",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-25T20:26:12.397Z",
+      "updatedAt": "2026-11-25T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>External ESP + aimbot patched</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 426,
+      "slug": "426-arc-raiders-hydra-update",
+      "forumId": "product-updates",
+      "title": "ARC Raiders Hydra Update",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-24T20:26:12.397Z",
+      "updatedAt": "2026-11-24T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Hydra loader + features updated</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 427,
+      "slug": "427-valorant-full-v5-79-update",
+      "forumId": "product-updates",
+      "title": "Valorant Full v5.79 Update",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-24T20:26:12.397Z",
+      "updatedAt": "2026-11-24T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Full client matched to current Valorant version</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 428,
+      "slug": "428-permanent-spoofer-update",
+      "forumId": "product-updates",
+      "title": "Permanent Spoofer Update",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-23T20:26:12.397Z",
+      "updatedAt": "2026-11-23T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Spoofer cleaned for Fortnite / ARC / Rust HWID bans</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 429,
+      "slug": "429-rob-run-external-update-v11",
+      "forumId": "product-updates",
+      "title": "Rob Run External Update v11",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-23T20:26:12.397Z",
+      "updatedAt": "2026-11-23T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>External updated for latest Rob Run patch</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 430,
+      "slug": "430-rob-run-internal-update-1-0-1",
+      "forumId": "product-updates",
+      "title": "Rob Run Internal Update 1.0.1",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-22T20:26:12.397Z",
+      "updatedAt": "2026-11-22T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Internal stability fixes</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 431,
+      "slug": "431-warzone-external-update",
+      "forumId": "product-updates",
+      "title": "Warzone External Update",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-21T20:26:12.397Z",
+      "updatedAt": "2026-11-21T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Warzone / BO7 external offsets updated</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 432,
+      "slug": "432-r6-inferno-update",
+      "forumId": "product-updates",
+      "title": "R6 Inferno Update",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-20T20:26:12.397Z",
+      "updatedAt": "2026-11-20T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Rainbow Six Siege Inferno rebuilt</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 433,
+      "slug": "433-apex-cheats-update",
+      "forumId": "product-updates",
+      "title": "Apex Cheats Update",
+      "author": "Trx",
+      "authorRole": "Zombie Administrator",
+      "avatar": "/images/avatars/trx.png",
+      "createdAt": "2026-11-19T20:26:12.397Z",
+      "updatedAt": "2026-11-19T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Apex Legends aimbot + ESP refreshed</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    },
+    {
+      "id": 434,
+      "slug": "434-temporary-spoofer-update",
+      "forumId": "product-updates",
+      "title": "Temporary Spoofer Update",
+      "author": "Methax",
+      "authorRole": "Zombie Services Owner",
+      "avatar": "/images/avatars/methax.webp",
+      "createdAt": "2026-11-18T20:26:12.397Z",
+      "updatedAt": "2026-11-18T20:26:12.397Z",
+      "pinned": false,
+      "bodyHtml": "<ul><li>Updated to latest game version</li><li>Temp spoofer cleaned + faster spoof cycle</li></ul><p><strong>Status:</strong> Undetected (Working)</p>"
+    }
+  ]
+}
