@@ -9,8 +9,8 @@ window.ZOMBIE_KOMERZA = {
   /* Local front GFX for homepage + /store category tiles (exact art) */
   categoryGfx: {
     fortnite: "/images/front-fortnite.jpg?v=front1",
-    "hwid-spoofers": "/images/front-hwid.jpg?v=front1",
-    "hwid-spoofer": "/images/front-hwid.jpg?v=front1",
+    "hwid-spoofers": "/images/front-hwid.jpg?v=front2",
+    "hwid-spoofer": "/images/front-hwid.jpg?v=front2",
     rust: "/images/front-rust.jpg?v=front1",
     "call-of-duty": "/images/front-cod.jpg?v=front1",
     "arc-raiders": "/images/front-arc.jpg?v=front1",
