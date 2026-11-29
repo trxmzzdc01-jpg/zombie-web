@@ -26,16 +26,38 @@
   }
 
   function categoryImage(category) {
-    if (category && category.imageName) return imageUrl(category.imageName);
-    // Prefer first product's Komerza UGC image over old local Kylo front art
-    var first = category && category.products && category.products[0];
-    if (first) {
-      var fromProduct = productImage(first, "");
-      if (fromProduct) return fromProduct;
-    }
+    // Front + /store tiles: always use baked local category art
     var key = slugify(category && (category.slug || category.name));
     var map = CFG.categoryGfx || {};
-    return map[key] || "/images/front-hwid.jpg";
+    if (map[key]) return map[key];
+    if (map[key.replace(/-cheats$/, "")]) return map[key.replace(/-cheats$/, "")];
+    return "/images/front-hwid.jpg";
+  }
+
+  function sortCategoriesForStore(categories) {
+    var order = CFG.categoryOrder || [
+      "fortnite",
+      "hwid-spoofers",
+      "hwid-spoofer",
+      "rust",
+      "call-of-duty",
+      "arc-raiders",
+      "rainbow-six-siege",
+      "apex-legends",
+      "rob-run",
+      "rob-run-cheats"
+    ];
+    var rank = Object.create(null);
+    order.forEach(function (slug, i) { rank[slug] = i; });
+    return (categories || []).slice().sort(function (a, b) {
+      var ka = slugify(a.slug || a.name);
+      var kb = slugify(b.slug || b.name);
+      var ra = rank[ka];
+      var rb = rank[kb];
+      if (ra === undefined) ra = 1000 + (a.order || 0);
+      if (rb === undefined) rb = 1000 + (b.order || 0);
+      return ra - rb;
+    });
   }
 
   function categoryPath(category) {
@@ -439,9 +461,10 @@
     list.innerHTML = "";
     try {
       var store = await getStore();
-      renderCategoryTiles(list, publicCategories(store));
+      var cats = sortCategoriesForStore(publicCategories(store));
+      renderCategoryTiles(list, cats);
       document.querySelectorAll("[data-zombie-category-menu]").forEach(function (menu) {
-        renderSideMenu(menu, publicCategories(store));
+        renderSideMenu(menu, cats);
       });
     } catch (err) {
       console.warn("[zombie-store] categories", err);

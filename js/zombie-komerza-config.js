@@ -6,17 +6,30 @@ window.ZOMBIE_KOMERZA = {
   setupUrl: "https://zombie-setup.vercel.app/",
   discordUrl: "https://discord.gg/5cgbDGFmUy",
   ugcBase: "https://ugc.komerza.com",
-  /* Local front GFX for category tiles when Komerza has no category image */
+  /* Local front GFX for homepage + /store category tiles (exact art) */
   categoryGfx: {
-    rust: "/images/front-rust.jpg",
-    "arc-raiders": "/images/front-arc.jpg",
-    "call-of-duty": "/images/front-cod.jpg",
-    "hwid-spoofers": "/images/front-hwid.jpg",
-    "apex-legends": "/images/front-apex.jpg",
-    "rob-run": "/images/front-rob-run.png",
-    "rainbow-six-siege": "/images/front-r6.jpg",
-    fortnite: "/images/front-fortnite.jpg"
+    fortnite: "/images/front-fortnite.jpg?v=front1",
+    "hwid-spoofers": "/images/front-hwid.jpg?v=front1",
+    "hwid-spoofer": "/images/front-hwid.jpg?v=front1",
+    rust: "/images/front-rust.jpg?v=front1",
+    "call-of-duty": "/images/front-cod.jpg?v=front1",
+    "arc-raiders": "/images/front-arc.jpg?v=front1",
+    "rainbow-six-siege": "/images/front-r6.jpg?v=front1",
+    "apex-legends": "/images/front-apex.jpg?v=front1",
+    "rob-run": "/images/front-rob-run.png?v=front1",
+    "rob-run-cheats": "/images/front-rob-run.png?v=front1"
   },
+  /* Display order on homepage + /store */
+  categoryOrder: [
+    "fortnite",
+    "hwid-spoofers",
+    "rust",
+    "call-of-duty",
+    "arc-raiders",
+    "rainbow-six-siege",
+    "apex-legends",
+    "rob-run"
+  ],
   /* YouTube demos keyed by product slug / name match */
   productVideos: {
     rust: ["E7G1J5wlt_o", "5AYtlBj6UUc"],
