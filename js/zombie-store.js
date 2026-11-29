@@ -20,7 +20,21 @@
     return UGC + "/" + encodeURIComponent(fileName);
   }
 
+  function lockedProductImage(product) {
+    var map = CFG.productLocalImages || {};
+    if (!product) return "";
+    if (typeof product === "string") return map[slugify(product)] || "";
+    var slug = slugify(product.slug || "");
+    var name = slugify(product.name || "");
+    var folderMap = CFG.productLocalPaths || {};
+    var folder = slugify(folderMap[slug] || folderMap[name] || "");
+    return map[slug] || map[name] || map[folder] || "";
+  }
+
   function productImage(product, fallback) {
+    // Category + product cards: locked local art — never swap away from these
+    var locked = lockedProductImage(product);
+    if (locked) return locked;
     var name = product && product.imageNames && product.imageNames[0];
     return imageUrl(name, fallback || "/images/front-hwid.jpg");
   }
