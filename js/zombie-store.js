@@ -615,75 +615,8 @@
     setTimeout(finish, 2200);
   }
 
-  /** Swap hardcoded Kylo /images/boxes/* art to Komerza UGC on SEO + featured cards */
-  async function mountBoxImages() {
-    var imgs = Array.prototype.slice.call(
-      document.querySelectorAll('img[src*="/images/boxes/"]')
-    );
-    if (!imgs.length) return;
-    // Product gallery is handled by mountProductPage (hide-until-ready)
-    if (
-      document.body.getAttribute("data-pagecontroller") === "product" ||
-      document.querySelector("[data-zombie-product-page]")
-    ) {
-      return;
-    }
-    function mark(img) {
-      img.setAttribute("data-zombie-box-ready", "");
-    }
-    try {
-      await ensureSdk();
-      await getStore();
-      var cache = Object.create(null);
-      await Promise.all(
-        imgs.map(function (img) {
-          var link =
-            img.closest('a[href*="/store/product/"]') ||
-            (function () {
-              var wrap = img.closest("li, article, .cNexusProduct, .ipsBox, .ipsDataItem");
-              return wrap && wrap.querySelector('a[href*="/store/product/"]');
-            })();
-          if (!link) {
-            mark(img);
-            return Promise.resolve();
-          }
-          var match = String(link.getAttribute("href") || "").match(
-            /\/store\/product\/([^/?#]+)/
-          );
-          if (!match) {
-            mark(img);
-            return Promise.resolve();
-          }
-          var key = decodeURIComponent(match[1]);
-          var pending =
-            cache[key] ||
-            (cache[key] = resolveProduct(key)
-              .then(function (product) {
-                return productImage(product) || "";
-              })
-              .catch(function () {
-                return "";
-              }));
-          return pending.then(function (url) {
-            if (!url) {
-              mark(img);
-              return;
-            }
-            function onPaint() {
-              mark(img);
-            }
-            img.addEventListener("load", onPaint, { once: true });
-            img.addEventListener("error", onPaint, { once: true });
-            img.src = url;
-            if (img.complete) onPaint();
-          });
-        })
-      );
-    } catch (err) {
-      console.warn("[zombie-store] box images", err);
-      imgs.forEach(mark);
-    }
-  }
+  /** Legacy no-op — Kylo /images/boxes/* art was purged; HTML ships locked Zombie art */
+  async function mountBoxImages() {}
 
   function qtyValue() {
     var input = document.querySelector("#cluster_input_quantity");

@@ -84,12 +84,12 @@
   // Product box pictures for the games that have no product tile on the guides page (Accounts has several products,
   // so it keeps its tile).
   var PRODUCT_IMG = {
-    "fortnite-ultimate": "/images/boxes/FN-Ultimate.webp",
-    "bf6-hydra": "/images/boxes/BF6-Hydra.png",
-    "marvel-rivals-hydra": "/images/boxes/Marvel-Rivals-Hydra.png",
-    "eft-external": "/images/boxes/EFT-External.png",
-    "rob-run-external": "/images/boxes/Rob-Run-External.png",
-    "wardogs-external": "/images/boxes/Wardogs-External.png"
+    "fortnite-ultimate": "/images/products-locked/fortnite-ultimate.webp?v=lock2",
+    "bf6-hydra": "/images/products-locked/battlefield.webp?v=lock2",
+    "marvel-rivals-hydra": "/images/front-fortnite.jpg?v=z1",
+    "eft-external": "/images/products/eft-external/eft-1.webp?v=z1",
+    "rob-run-external": "/images/products-locked/rob-run-external.webp?v=lock2",
+    "wardogs-external": "/images/products/wardogs-external/wardogs-4.webp?v=z1"
   };
   var products = null;
   function buildProducts() {
